@@ -1,8 +1,6 @@
 from __future__ import annotations
 
 import argparse
-import json
-import os
 import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -13,6 +11,7 @@ import yaml
 from ecosystem.discovery.github import discover
 from ecosystem.evaluation.scoring import score
 from ecosystem.http import PublicAPI
+from ecosystem.ranking.ranking import build_rankings
 from ecosystem.reporting.report import render
 from ecosystem.research.github import research
 from ecosystem.security.assess import assess
@@ -26,7 +25,10 @@ def due(state: dict[str, Any], now: datetime | None = None, interval_hours: int 
     last = state.get("last_successful_run_at")
     if not last:
         return True
-    previous = datetime.fromisoformat(last.replace("Z", "+00:00"))
+    try:
+        previous = datetime.fromisoformat(last.replace("Z", "+00:00"))
+    except (AttributeError, TypeError, ValueError):
+        return True
     current = now or datetime.now(timezone.utc)
     if previous.tzinfo is None:
         previous = previous.replace(tzinfo=timezone.utc)
@@ -54,15 +56,9 @@ def run(force: bool = False, root: Path = ROOT, api: PublicAPI | None = None) ->
             item["evaluation"] = score(item)
         old = load_json(data / "resources.json", [])
         resources, changes = merge_resources(old, researched)
-        ranked: dict[str, list[dict[str, Any]]] = {}
-        for item in resources:
-            ranked.setdefault(item.get("category_id", "uncategorized"), []).append(item)
+        ranked = build_rankings(resources)
         save_json(data / "resources.json", resources)
-        save_json(data / "rankings.json", {
-            category: [{"name": item["name"], "url": item["url"], "score": item["evaluation"]["score"]}
-                       for item in sorted(items, key=lambda r: r["evaluation"]["score"], reverse=True)]
-            for category, items in ranked.items()
-        })
+        save_json(data / "rankings.json", ranked)
         save_json(data / "discoveries.json", {"generated_at": utc_now(), "changes": changes})
         save_json(data / "security.json", {item["url"]: item["security"] for item in resources})
         scan_date = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")

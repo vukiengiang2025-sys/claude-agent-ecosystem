@@ -46,7 +46,11 @@ jobs:
           python -m unittest discover -s tests -v
         env:
           PYTHONPATH: src
+      - name: Check whether a review PR is meaningful
+        id: meaningful
+        run: python scripts/check_meaningful_changes.py
       - name: Open or update review pull request
+        if: steps.meaningful.outputs.meaningful == 'true'
         uses: peter-evans/create-pull-request@v6
         with:
           token: ${{ secrets.GITHUB_TOKEN }}

@@ -7,6 +7,7 @@ from typing import Any
 def render(resources: list[dict[str, Any]], changes: list[dict[str, Any]], scan_date: str) -> str:
     by_score = sorted(resources, key=lambda item: item["evaluation"]["score"], reverse=True)
     new_items = [item for item in changes if item["type"] == "new"]
+    new_resources = _lookup(new_items, resources)
     warnings = [item for item in resources if item["security"]["status"] in {"critical", "review_required"}]
     inactive = [item for item in resources if item.get("archived") or _inactive(item)]
     lines = [
@@ -19,7 +20,7 @@ def render(resources: list[dict[str, Any]], changes: list[dict[str, Any]], scan_
         "",
         "## 2. Tài nguyên mới",
     ]
-    lines.extend(_resource_line(item) for item in _lookup(new_items, resources))
+    lines.extend(_resource_line(item) for item in new_resources)
     if not new_items:
         lines.append("- Không có tài nguyên mới trong đợt này.")
     lines += ["", "## 3. Tài nguyên được đề xuất hàng đầu"]
@@ -28,7 +29,18 @@ def render(resources: list[dict[str, Any]], changes: list[dict[str, Any]], scan_
     lines.extend(f'- {change["name"]}: {change["type"]} {change.get("from", "")} → {change.get("to", change.get("version", "" ) )}' for change in changes[:20])
     if not changes:
         lines.append("- Không phát hiện thay đổi so với dữ liệu trước.")
-    lines += ["", "## 5. Thay đổi thứ hạng", "Thứ hạng hiện tại dựa trên điểm tổng hợp; thay đổi qua các kỳ được ghi trong `history` của từng tài nguyên.", ""]
+    ranking_changes = [
+        item for item in changes
+        if item["type"] in {"score_changed", "security_status_changed"}
+    ]
+    lines += ["", "## 5. Thay đổi thứ hạng"]
+    if ranking_changes:
+        lines.extend(
+            f'- **{item["name"]}**: {item["type"]} — {item.get("from", "")} → {item.get("to", "")}'
+            for item in ranking_changes[:20]
+        )
+    else:
+        lines.append("- Không ghi nhận thay đổi thứ hạng hoặc trạng thái bảo mật đáng chú ý.")
     lines += ["## 6. Cảnh báo bảo mật"]
     lines.extend(f'- **{item["name"]}** ({item["security"]["status"]}, {item["security"]["score"]}/100): {"; ".join(item["security"]["findings"])}' for item in warnings[:20])
     if not warnings:

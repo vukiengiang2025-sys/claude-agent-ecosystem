@@ -46,6 +46,22 @@ def merge_resources(old: list[dict[str, Any]], new: list[dict[str, Any]]) -> tup
             if old_score != current_score:
                 history.append({"at": resource["verified_at"], "event": "score_changed", "previous": old_score, "score": current_score})
                 changes.append({"type": "score_changed", "name": resource["name"], "from": old_score, "to": current_score})
+            old_status = previous.get("security", {}).get("status")
+            current_status = resource.get("security", {}).get("status")
+            if old_status and old_status != current_status:
+                history.append({
+                    "at": resource["verified_at"],
+                    "event": "security_status_changed",
+                    "previous": old_status,
+                    "status": current_status,
+                })
+                changes.append({
+                    "type": "security_status_changed",
+                    "name": resource["name"],
+                    "url": resource["url"],
+                    "from": old_status,
+                    "to": current_status,
+                })
             if previous.get("latest_version") != resource.get("latest_version"):
                 history.append({"at": resource["verified_at"], "event": "release_changed", "previous": previous.get("latest_version"), "version": resource.get("latest_version")})
                 changes.append({"type": "release_changed", "name": resource["name"], "version": resource.get("latest_version")})

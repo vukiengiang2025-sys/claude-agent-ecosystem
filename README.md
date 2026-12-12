@@ -88,6 +88,8 @@ Edit `config/sources.yml`. Each `github_search` entry needs a GitHub search `que
 * `state.json`: run status and last successful timestamp.
 * `reports/latest-report.md` plus dated reports: generated Vietnamese reports.
 
+`rankings.json` now also maintains independent named rankings for Claude Code Skills, MCP servers, Claude Code plugins, agent frameworks, coding tools, automation tools, memory/RAG, local AI, developer productivity, security/sandboxing, and new discoveries. Category rankings remain available in `all_categories`.
+
 Resource identity is canonical repository URL (fallback package/name). Older resource records remain in storage if a query no longer returns them; disappearance is not enough evidence to mark a resource removed or deprecated.
 
 ## Contributing
