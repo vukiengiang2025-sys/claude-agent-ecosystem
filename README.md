@@ -61,6 +61,18 @@ To enable:
 
 Unauthenticated public GitHub API access is supported but rate-limited. The Actions-provided token raises the limit; no paid API is needed.
 
+## Daily Telegram digest
+
+The separate `Daily Telegram digest` workflow sends a compact Vietnamese summary every day at 03:37 UTC, independently of the 72-hour research scan. It reports the latest snapshot available: resource count and mean score, new discoveries from the latest scan, critical/review security counts, top five resources, and a link to the full report. The scheduled job does not run research and does not change repository data.
+
+To enable Telegram delivery:
+1. Create a Telegram bot with `@BotFather` and obtain its bot token.
+2. Obtain the destination chat ID (start a conversation with the bot first; for groups, add the bot and use the group's chat ID).
+3. In repository **Settings → Secrets and variables → Actions**, add `TELEGRAM_BOT_TOKEN` and `TELEGRAM_CHAT_ID`.
+4. Run **Actions → Daily Telegram digest → Run workflow** to test delivery.
+
+Credentials are read only from Actions Secrets, are never written to logs or files, and have no GitHub write permissions. A missing secret or Telegram error fails the job visibly. GitHub scheduled workflows are best-effort and may be delayed; they do not guarantee exact-to-the-minute delivery.
+
 ## Run locally
 
 ```bash
