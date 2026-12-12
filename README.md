@@ -18,7 +18,7 @@ config/ ──> discovery (GitHub Search) ──> research (GitHub public API)
                                        ├─> weighted evaluation
                                        └─> deduplicated JSON + change history
                                                     └─> Vietnamese Markdown report
-GitHub Actions daily schedule ──> 72-hour gate ──> tests/validation ──> review PR
+GitHub Actions daily schedule ──> 24-hour gate ──> tests/validation ──> review PR
 ```
 
 Python modules live in `src/ecosystem/`; tracked snapshots and scheduler state are under `data/`; report history is retained in `reports/history/`. API calls use the Python standard library, with PyYAML used only for YAML configuration.
@@ -49,7 +49,7 @@ Adoption is capped and cannot independently produce a high score. Insufficient s
 
 ## Automated schedule and pull requests
 
-`.github/workflows/ecosystem-update.yml` runs daily at 02:17 UTC. The persistent `data/state.json` timestamp enforces a true minimum 72-hour gap since the **last successful scan**; the daily cron is only a wake-up trigger. `workflow_dispatch` supports an optional `force` input. A failed/incomplete scan records failure but does not advance `last_successful_run_at`.
+`.github/workflows/ecosystem-update.yml` runs daily at 02:17 UTC. The persistent `data/state.json` timestamp enforces a true minimum 24-hour gap since the **last successful scan**; the daily cron is only a wake-up trigger. `workflow_dispatch` supports an optional `force` input. A failed/incomplete scan records failure but does not advance `last_successful_run_at`.
 
 The workflow has a concurrency group, bounded API retries, and uses `GITHUB_TOKEN` only for public GitHub API calls. Successful changes are validated and tested before `peter-evans/create-pull-request` opens or updates a review PR. Nothing is auto-merged.
 
@@ -63,7 +63,7 @@ Unauthenticated public GitHub API access is supported but rate-limited. The Acti
 
 ## Daily Telegram digest
 
-The separate `Daily Telegram digest` workflow sends a compact Vietnamese summary every day at 03:37 UTC, independently of the 72-hour research scan. It reports the latest snapshot available: resource count and mean score, new discoveries from the latest scan, critical/review security counts, top five resources, and a link to the full report. The scheduled job does not run research and does not change repository data.
+The separate `Daily Telegram digest` workflow sends a compact Vietnamese summary every day at 03:37 UTC, independently of the 24-hour research scan. It reports the latest snapshot available: resource count and mean score, new discoveries from the latest scan, critical/review security counts, top five resources, and a link to the full report. The scheduled job does not run research and does not change repository data.
 
 To enable Telegram delivery:
 1. Create a Telegram bot with `@BotFather` and obtain its bot token.

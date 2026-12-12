@@ -38,11 +38,11 @@ class SecurityTests(unittest.TestCase):
 
 
 class SchedulerTests(unittest.TestCase):
-    def test_requires_full_72_hours_after_success(self):
+    def test_requires_full_24_hours_after_success(self):
         now = datetime(2026, 1, 4, tzinfo=timezone.utc)
-        state = {"last_successful_run_at": (now - timedelta(hours=71, minutes=59)).isoformat()}
+        state = {"last_successful_run_at": (now - timedelta(hours=23, minutes=59)).isoformat()}
         self.assertFalse(due(state, now))
-        state["last_successful_run_at"] = (now - timedelta(hours=72)).isoformat()
+        state["last_successful_run_at"] = (now - timedelta(hours=24)).isoformat()
         self.assertTrue(due(state, now))
 
     def test_malformed_success_timestamp_can_recover(self):

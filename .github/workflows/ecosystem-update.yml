@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       force:
-        description: Run even if the previous successful scan was less than 72 hours ago
+        description: Run even if the previous successful scan was less than 24 hours ago
         type: boolean
         default: false
 

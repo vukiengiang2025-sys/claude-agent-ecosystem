@@ -22,9 +22,14 @@ from ecosystem.storage.store import load_json, merge_resources, save_json, save_
 
 ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "data"
+MIN_UPDATE_INTERVAL_HOURS = 24
 
 
-def due(state: dict[str, Any], now: datetime | None = None, interval_hours: int = 72) -> bool:
+def due(
+    state: dict[str, Any],
+    now: datetime | None = None,
+    interval_hours: int = MIN_UPDATE_INTERVAL_HOURS,
+) -> bool:
     last = state.get("last_successful_run_at")
     if not last:
         return True
@@ -43,7 +48,7 @@ def run(force: bool = False, root: Path = ROOT, api: PublicAPI | None = None) ->
     state_path = data / "state.json"
     state = load_json(state_path, {})
     if not force and not due(state):
-        print("Update skipped: successful run was less than 72 hours ago.")
+        print(f"Update skipped: successful run was less than {MIN_UPDATE_INTERVAL_HOURS} hours ago.")
         return False
     started = utc_now()
     try:
@@ -129,7 +134,11 @@ def run(force: bool = False, root: Path = ROOT, api: PublicAPI | None = None) ->
 
 def main() -> int:
     parser = argparse.ArgumentParser(description="Research and curate Claude agent ecosystem resources.")
-    parser.add_argument("--force", action="store_true", help="Run even if the last successful scan was less than 72 hours ago.")
+    parser.add_argument(
+        "--force",
+        action="store_true",
+        help=f"Run even if the last successful scan was less than {MIN_UPDATE_INTERVAL_HOURS} hours ago.",
+    )
     args = parser.parse_args()
     try:
         run(force=args.force)
