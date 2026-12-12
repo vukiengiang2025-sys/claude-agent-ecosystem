@@ -34,6 +34,36 @@ def score(resource: dict[str, Any]) -> dict[str, Any]:
         "score": weighted,
         "criteria": evidence,
         "weights": WEIGHTS,
+        "criterion_evidence": {
+            "usefulness": {
+                "signals": ["agent/mcp/claude/llm keyword match" if any(k in (topics + description.lower()) for k in ("agent", "mcp", "claude", "llm")) else "limited ecosystem keyword match"],
+                "observed_at": datetime.now(timezone.utc).isoformat(),
+            },
+            "maintenance": {
+                "signals": [f"pushed_at={resource.get('pushed_at') or 'unknown'}", f"archived={resource.get('archived', False)}"],
+                "observed_at": datetime.now(timezone.utc).isoformat(),
+            },
+            "documentation": {
+                "signals": [f"readme_excerpt_chars={len(readme)}"],
+                "observed_at": datetime.now(timezone.utc).isoformat(),
+            },
+            "compatibility": {
+                "signals": ["claude/mcp/agent-skill keyword evidence" if any(k in (topics + description.lower() + readme.lower()) for k in ("claude", "mcp", "model context protocol", "skill.md")) else "no explicit compatibility evidence"],
+                "observed_at": datetime.now(timezone.utc).isoformat(),
+            },
+            "security": {
+                "signals": [resource.get("security", {}).get("status", "unknown")],
+                "observed_at": datetime.now(timezone.utc).isoformat(),
+            },
+            "adoption": {
+                "signals": [f"stars={resource.get('stars', 0)}", f"forks={resource.get('forks', 0)}"],
+                "observed_at": datetime.now(timezone.utc).isoformat(),
+            },
+            "technical_quality": {
+                "signals": [f"license={resource.get('license') or 'unknown'}"],
+                "observed_at": datetime.now(timezone.utc).isoformat(),
+            },
+        },
         "tier": tier(weighted),
         "scored_at": datetime.now(timezone.utc).isoformat(),
         "method": "heuristic-v1; scores are evidence-based triage, not a substitute for expert review",

@@ -77,6 +77,20 @@ def _identity(resource: dict[str, Any]) -> str:
     return f'{resource.get("package_id", "")}:{resource.get("name", "").strip().lower()}'
 
 
+def find_duplicate_resources(resources: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    groups: dict[str, list[dict[str, Any]]] = {}
+    for resource in resources:
+        identity = resource.get("package_id")
+        if not identity:
+            identity = "url:" + resource.get("url", "").rstrip("/").lower()
+        groups.setdefault(identity, []).append(resource)
+    return [
+        {"identity": identity, "resources": [item["url"] for item in items]}
+        for identity, items in groups.items()
+        if len(items) > 1
+    ]
+
+
 def save_state(path: Path, *, started: str, finished: str, status: str, error: str | None = None) -> None:
     previous = load_json(path, {})
     state = {

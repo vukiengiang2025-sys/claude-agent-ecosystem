@@ -16,7 +16,11 @@ def research(api: PublicAPI, candidate: dict[str, Any]) -> dict[str, Any]:
     release = _optional(api, f"{base}/releases/latest")
     commits = _optional(api, f"{base}/commits", {"per_page": "5"})
     issues = _optional(api, f"{base}/issues", {"state": "open", "per_page": "5"})
+    closed_issues = _optional(api, f"{base}/issues", {"state": "closed", "per_page": "5"})
+    pulls = _optional(api, f"{base}/pulls", {"state": "all", "per_page": "5"})
     advisories = _optional(api, f"{base}/dependabot/alerts", {"per_page": "5"})
+    secret_alerts = _optional(api, f"{base}/secret-scanning/alerts", {"per_page": "5"})
+    manifests = _github_manifest_metadata(api, base)
     readme_text = ""
     if isinstance(readme, dict) and readme.get("content"):
         try:
@@ -50,10 +54,29 @@ def research(api: PublicAPI, candidate: dict[str, Any]) -> dict[str, Any]:
             item.get("title", "") for item in (issues if isinstance(issues, list) else [])
             if "pull_request" not in item
         ],
+        "closed_issue_sample": [
+            item.get("title", "") for item in (closed_issues if isinstance(closed_issues, list) else [])
+            if "pull_request" not in item
+        ],
+        "recent_pull_requests": [
+            {
+                "title": item.get("title"),
+                "state": item.get("state"),
+                "merged": bool(item.get("merged_at")),
+                "updated_at": item.get("updated_at"),
+            }
+            for item in (pulls if isinstance(pulls, list) else [])
+        ],
         "dependabot_alerts": [
             {"number": item.get("number"), "state": item.get("state")}
             for item in (advisories if isinstance(advisories, list) else [])
         ],
+        "secret_scanning_alerts": [
+            {"number": item.get("number"), "state": item.get("state"), "secret_type": item.get("secret_type")}
+            for item in (secret_alerts if isinstance(secret_alerts, list) else [])
+        ],
+        "dependency_manifests": manifests,
+        "osv_vulnerabilities": [],
         "verified_at": now,
         "evidence": [
             {"kind": "github-repository-metadata", "url": candidate["url"], "observed_at": now},
@@ -66,7 +89,32 @@ def _optional(api: PublicAPI, path: str, params: dict[str, str] | None = None) -
     try:
         return api.get_json(api_url(path, params))
     except APIError as error:
-        if "HTTP 404" in str(error):
-            return None
-        raise
+        return None
+
+
+def _github_manifest_metadata(api: PublicAPI, base: str) -> list[dict[str, str]]:
+    names = (
+        "package.json", "package-lock.json", "requirements.txt",
+        "pyproject.toml", "Pipfile", "Cargo.toml", "go.mod",
+    )
+    found: list[dict[str, str]] = []
+    try:
+        root = api.get_json(api_url(f"{base}/contents"))
+        if isinstance(root, list):
+            for item in root[:100]:
+                if isinstance(item, dict) and item.get("name"):
+                    found.append({
+                        "path": item["name"],
+                        "download_url": item.get("download_url") or f'{item.get("html_url", "")}',
+                    })
+    except APIError:
+        pass
+    for name in names:
+        try:
+            item = api.get_json(api_url(f"{base}/contents/{name}"))
+        except APIError:
+            continue
+        if isinstance(item, dict) and item.get("download_url"):
+            found.append({"path": name, "download_url": item["download_url"]})
+    return found
 

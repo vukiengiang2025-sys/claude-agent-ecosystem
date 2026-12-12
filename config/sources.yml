@@ -26,4 +26,17 @@ github_organizations:
   - anthropics
   - modelcontextprotocol
   - huggingface
+registry_search:
+  pypi:
+    - claude agent
+    - mcp
+    - agent memory
+    - agentic rag
+  npm:
+    - '@modelcontextprotocol'
+    - claude agent
+    - browser automation ai
+  huggingface:
+    - claude agents
+    - mcp
 

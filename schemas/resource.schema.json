@@ -11,10 +11,11 @@
     "security": {"type": "object", "required": ["status", "score", "confidence"]},
     "evaluation": {
       "type": "object",
-      "required": ["score", "criteria", "tier"],
+      "required": ["score", "criteria", "criterion_evidence", "tier"],
       "properties": {
         "score": {"type": "integer", "minimum": 0, "maximum": 100},
         "criteria": {"type": "object"},
+        "criterion_evidence": {"type": "object"},
         "tier": {"type": "string"}
       }
     }

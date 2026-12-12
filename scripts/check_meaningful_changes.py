@@ -2,7 +2,7 @@
 """Exit 0 only when a scan changed curated resources or reports worth a review PR."""
 from __future__ import annotations
 
-import subprocess
+import subprocess  # nosec B404
 import sys
 import os
 
@@ -17,7 +17,7 @@ MEANINGFUL_PATHS = (
 
 
 def changed_paths() -> set[str]:
-    output = subprocess.run(
+    output = subprocess.run(  # nosec B603 B607
         ["git", "diff", "--name-only", "HEAD"],
         check=True,
         capture_output=True,

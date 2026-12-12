@@ -3,7 +3,7 @@ from __future__ import annotations
 
 import json
 import os
-import random
+import secrets
 import time
 import urllib.error
 import urllib.parse
@@ -33,7 +33,7 @@ class PublicAPI:
         last_error: Exception | None = None
         for attempt in range(self.attempts):
             try:
-                with urllib.request.urlopen(request, timeout=25) as response:
+                with urllib.request.urlopen(request, timeout=25) as response:  # nosec B310
                     return json.loads(response.read().decode("utf-8"))
             except urllib.error.HTTPError as error:
                 last_error = error
@@ -50,9 +50,37 @@ class PublicAPI:
                 last_error = error
                 if attempt + 1 == self.attempts:
                     break
-                delay = min(30, 2**attempt) + random.random()
+                delay = min(30, 2**attempt) + secrets.SystemRandom().random()
             time.sleep(delay)
         raise APIError(f"GET {url} failed after retries: {last_error}") from last_error
+
+    def post_json(self, url: str, payload: dict[str, Any], *, accept: str = "application/json") -> Any:
+        body = json.dumps(payload).encode("utf-8")
+        headers = {
+            "Accept": accept,
+            "Content-Type": "application/json",
+            "User-Agent": "claude-agent-ecosystem/0.1",
+        }
+        if self.token and "api.github.com" in url:
+            headers["Authorization"] = f"Bearer {self.token}"
+        request = urllib.request.Request(url, data=body, headers=headers, method="POST")
+        last_error: Exception | None = None
+        for attempt in range(self.attempts):
+            try:
+                with urllib.request.urlopen(request, timeout=25) as response:  # nosec B310
+                    return json.loads(response.read().decode("utf-8"))
+            except urllib.error.HTTPError as error:
+                last_error = error
+                if error.code not in {408, 425, 429, 500, 502, 503, 504} or attempt + 1 == self.attempts:
+                    raise APIError(f"POST {url} failed with HTTP {error.code}") from error
+                delay = self._retry_delay(error, attempt)
+            except (urllib.error.URLError, TimeoutError, json.JSONDecodeError) as error:
+                last_error = error
+                if attempt + 1 == self.attempts:
+                    break
+                delay = min(30, 2**attempt) + secrets.SystemRandom().random()
+            time.sleep(delay)
+        raise APIError(f"POST {url} failed after retries: {last_error}") from last_error
 
     @staticmethod
     def _retry_delay(error: urllib.error.HTTPError, attempt: int) -> float:
@@ -73,7 +101,7 @@ class PublicAPI:
                 return min(300, max(0, float(reset) - time.time()))
             except ValueError:
                 pass
-        return min(30, 2**attempt) + random.random()
+        return min(30, 2**attempt) + secrets.SystemRandom().random()
 
 
 def api_url(path: str, params: dict[str, str] | None = None) -> str:

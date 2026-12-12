@@ -98,5 +98,5 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Please include source links and distingu
 
 ## Limitations and roadmap
 
-The initial version researches GitHub repositories only and makes sequential API calls. It does not yet crawl releases/changelogs, full source trees, commit/issue/PR histories, package registries, OSV, GitHub advisories, secret scanning, dependency manifests, or all twenty category-specific recommendation lists. API visibility and README snippets are incomplete evidence. Add these integrations with source-specific provenance, pagination, rate-limit budgets, robust schemas, and mocked tests before claiming broad coverage.
+The engine now aggregates GitHub metadata, PyPI, npm, Hugging Face, official documentation URLs, OSV records, and visible GitHub advisory/secret metadata. Remaining limitations include full source-tree/dependency analysis, pagination for every source, PyPI/npm/Hugging Face release-history indexing, and human confirmation of prompt-injection or supply-chain findings. Public API visibility is incomplete evidence and is never a safety certification.
 

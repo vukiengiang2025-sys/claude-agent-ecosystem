@@ -12,6 +12,9 @@ from ecosystem.discovery.github import discover
 from ecosystem.evaluation.scoring import score
 from ecosystem.http import PublicAPI
 from ecosystem.ranking.ranking import build_rankings
+from ecosystem.research.registries import research as research_registry
+from ecosystem.security.osv import query_osv
+from ecosystem.discovery.registries import discover_huggingface, discover_npm, discover_pypi
 from ecosystem.reporting.report import render
 from ecosystem.research.github import research
 from ecosystem.security.assess import assess
@@ -48,10 +51,60 @@ def run(force: bool = False, root: Path = ROOT, api: PublicAPI | None = None) ->
             sources = yaml.safe_load(handle)
         client = api or PublicAPI()
         candidates = discover(client, sources["github_search"])
+        registry_sources = sources.get("registry_search", {})
+        candidates.extend(discover_pypi(registry_sources.get("pypi", [])))
+        candidates.extend(discover_npm(registry_sources.get("npm", [])))
+        candidates.extend(discover_huggingface(registry_sources.get("huggingface", [])))
+        for index, url in enumerate(sources.get("official_docs", [])):
+            candidates.append({
+                "name": url.split("//", 1)[-1].split("/", 1)[0],
+                "url": url,
+                "description": "Official documentation source",
+                "category_id": "model-integration",
+                "discovered_via": "official-documentation",
+                "package_id": f"official-doc:{url.lower()}",
+                "stars": 0,
+                "topics": ["official", "documentation"],
+            })
         if not candidates:
             raise RuntimeError("Discovery returned no resources; scan is incomplete.")
-        researched = [research(client, candidate) for candidate in candidates]
+        researched = [
+            research(client, candidate)
+            if candidate.get("discovered_via") == "github-search"
+            else (
+                research_registry(candidate)
+                if candidate.get("discovered_via") in {"pypi", "npm", "huggingface"}
+                else {
+                    **candidate,
+                    "package_type": "documentation",
+                    "latest_version": None,
+                    "readme_excerpt": "",
+                    "readme_url": candidate["url"],
+                    "archived": False,
+                    "pushed_at": None,
+                    "open_issues": 0,
+                    "forks": 0,
+                    "stars": 0,
+                    "dependabot_alerts": [],
+                    "secret_scanning_alerts": [],
+                    "osv_vulnerabilities": [],
+                    "verified_at": utc_now(),
+                    "evidence": [{"kind": "official-documentation", "url": candidate["url"], "observed_at": utc_now()}],
+                }
+            )
+            for candidate in candidates
+        ]
         for item in researched:
+            if item.get("package_type") == "pypi":
+                item["osv_vulnerabilities"] = query_osv(
+                    client, "PyPI", item["name"], item.get("latest_version")
+                )
+            elif item.get("package_type") == "npm":
+                item["osv_vulnerabilities"] = query_osv(
+                    client, "npm", item["name"], item.get("latest_version")
+                )
+            else:
+                item["osv_vulnerabilities"] = []
             item["security"] = assess(item)
             item["evaluation"] = score(item)
         old = load_json(data / "resources.json", [])

@@ -37,6 +37,17 @@ def main() -> int:
         urls = [resource["url"].rstrip("/").lower() for resource in resources]
         if len(urls) != len(set(urls)):
             raise ValueError("duplicate resource URLs detected")
+        identities: dict[str, list[str]] = {}
+        for resource in resources:
+            identity = resource.get("package_id") or "url:" + resource["url"].rstrip("/").lower()
+            identities.setdefault(identity, []).append(resource["url"])
+        duplicates = [
+            {"identity": identity, "resources": urls}
+            for identity, urls in identities.items()
+            if len(urls) > 1
+        ]
+        if duplicates:
+            raise ValueError(f"duplicate package/resource identities detected: {duplicates}")
     except Exception as error:
         print(f"Validation failed: {error}", file=sys.stderr)
         return 1
