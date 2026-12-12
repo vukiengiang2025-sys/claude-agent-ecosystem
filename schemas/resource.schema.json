@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Ecosystem resource",
+  "type": "object",
+  "required": ["name", "url", "category_id", "verified_at", "security", "evaluation"],
+  "properties": {
+    "name": {"type": "string", "minLength": 1},
+    "url": {"type": "string", "format": "uri"},
+    "category_id": {"type": "string"},
+    "verified_at": {"type": "string"},
+    "security": {"type": "object", "required": ["status", "score", "confidence"]},
+    "evaluation": {
+      "type": "object",
+      "required": ["score", "criteria", "tier"],
+      "properties": {
+        "score": {"type": "integer", "minimum": 0, "maximum": 100},
+        "criteria": {"type": "object"},
+        "tier": {"type": "string"}
+      }
+    }
+  }
+}
+

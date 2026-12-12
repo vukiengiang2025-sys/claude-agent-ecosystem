@@ -1,0 +1,62 @@
+categories:
+  - id: claude-code-skills
+    name: Claude Code Skills
+    keywords: ["claude code skill", "SKILL.md"]
+  - id: agent-skills
+    name: Agent Skills
+    keywords: ["agent skills", "SKILL.md collection"]
+  - id: mcp-servers-clients
+    name: MCP Servers and Clients
+    keywords: ["MCP server", "MCP client"]
+  - id: claude-code-plugins
+    name: Claude Code Plugins
+    keywords: ["Claude Code plugin"]
+  - id: claude-code-hooks
+    name: Claude Code Hooks
+    keywords: ["Claude Code hooks"]
+  - id: custom-agents
+    name: Custom Agents and Subagents
+    keywords: ["AI subagents", "custom agents"]
+  - id: cli-tools
+    name: CLI Tools
+    keywords: ["AI coding CLI", "agent CLI"]
+  - id: agent-frameworks
+    name: AI Agent Frameworks
+    keywords: ["AI agent framework"]
+  - id: coding-agents
+    name: Coding and Software Engineering Agents
+    keywords: ["coding agent", "software engineering agent"]
+  - id: browser-automation
+    name: Browser Automation
+    keywords: ["browser automation agent"]
+  - id: computer-use
+    name: Computer Use and Automation
+    keywords: ["computer use agent"]
+  - id: memory-systems
+    name: Memory Systems and Long-term Memory
+    keywords: ["agent memory", "long-term memory"]
+  - id: rag-knowledge
+    name: RAG and Knowledge Management
+    keywords: ["agentic RAG", "knowledge management"]
+  - id: vector-databases
+    name: Vector Databases
+    keywords: ["vector database"]
+  - id: workflow-automation
+    name: Workflow Automation
+    keywords: ["AI workflow automation"]
+  - id: developer-productivity
+    name: Developer Productivity Applications
+    keywords: ["developer productivity AI"]
+  - id: model-integration
+    name: AI Model Integration
+    keywords: ["LLM provider integration"]
+  - id: security-sandboxing
+    name: Security, Sandboxing, and Permission Management
+    keywords: ["AI agent sandbox", "agent security"]
+  - id: observability-evaluation
+    name: Monitoring, Evaluation, and Observability
+    keywords: ["LLM evaluation observability"]
+  - id: local-ai
+    name: Self-hosted and Local AI Tools
+    keywords: ["local AI agents", "self-hosted LLM"]
+

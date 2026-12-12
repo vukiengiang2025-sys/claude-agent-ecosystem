@@ -1,0 +1,29 @@
+github_search:
+  - query: '("MCP server" OR "Model Context Protocol")'
+    category: mcp-servers-clients
+  - query: '"SKILL.md" OR "Claude Code skill"'
+    category: claude-code-skills
+  - query: '"Claude Code" (plugin OR hooks OR subagent)'
+    category: claude-code-plugins
+  - query: '"AI agent" (framework OR orchestration OR coding)'
+    category: agent-frameworks
+  - query: '(agent memory OR agentic RAG OR vector database)'
+    category: memory-systems
+  - query: '(browser automation OR computer use) (agent OR AI)'
+    category: browser-automation
+  - query: '(agent sandbox OR LLM security OR prompt injection)'
+    category: security-sandboxing
+  - query: '(local AI OR self-hosted LLM) (agent OR coding)'
+    category: local-ai
+official_docs:
+  - https://docs.anthropic.com/
+  - https://code.claude.com/docs/
+  - https://modelcontextprotocol.io/
+  - https://huggingface.co/docs
+  - https://python.langchain.com/docs/
+  - https://docs.llamaindex.ai/
+github_organizations:
+  - anthropics
+  - modelcontextprotocol
+  - huggingface
+

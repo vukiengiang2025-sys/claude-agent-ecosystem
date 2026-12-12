@@ -1,0 +1,61 @@
+name: Ecosystem update
+
+on:
+  schedule:
+    - cron: "17 2 * * *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: Run even if the previous successful scan was less than 72 hours ago
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: ecosystem-update
+  cancel-in-progress: false
+
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Run research scan
+        run: |
+          if [[ "${{ github.event_name }}" == "workflow_dispatch" && "${{ inputs.force }}" == "true" ]]; then
+            python -m ecosystem.pipeline --force
+          else
+            python -m ecosystem.pipeline
+          fi
+        working-directory: .
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PYTHONPATH: src
+      - name: Validate generated data and run tests
+        run: |
+          python scripts/validate.py
+          python -m unittest discover -s tests -v
+        env:
+          PYTHONPATH: src
+      - name: Open or update review pull request
+        uses: peter-evans/create-pull-request@v6
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          branch: automation/ecosystem-update
+          delete-branch: true
+          title: "chore: ecosystem intelligence update"
+          commit-message: "chore: refresh ecosystem intelligence"
+          body: |
+            Automated, metadata-only research update. Review the Vietnamese report, score changes, and security findings before merging.
+
+            This workflow does not install or execute discovered projects and never merges automatically.
+

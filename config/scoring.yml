@@ -1,0 +1,17 @@
+weights:
+  usefulness: 20
+  technical_quality: 15
+  maintenance: 15
+  documentation: 10
+  compatibility: 15
+  security: 15
+  adoption: 10
+tiers:
+  exceptional: 90
+  highly_recommended: 80
+  recommended: 70
+  experimental: 60
+security:
+  insufficient_evidence_max: 69
+  critical_issue_max: 0
+
