@@ -1,4 +1,725 @@
 {
-  "generated_at": null,
-  "changes": []
+  "changes": [
+    {
+      "name": "davidwallace80/microsoft-todo-cli",
+      "type": "new",
+      "url": "https://github.com/davidwallace80/microsoft-todo-cli"
+    },
+    {
+      "name": "KTommy-star/survey-repo-builder",
+      "type": "new",
+      "url": "https://github.com/KTommy-star/survey-repo-builder"
+    },
+    {
+      "name": "stjmelliott/exspeedite-agent-skills",
+      "type": "new",
+      "url": "https://github.com/stjmelliott/exspeedite-agent-skills"
+    },
+    {
+      "name": "iorlas/iorlas-marketplace",
+      "type": "new",
+      "url": "https://github.com/iorlas/iorlas-marketplace"
+    },
+    {
+      "name": "harikrishnan94/agent-skills",
+      "type": "new",
+      "url": "https://github.com/harikrishnan94/agent-skills"
+    },
+    {
+      "name": "RogueAssassin/roguekit",
+      "type": "new",
+      "url": "https://github.com/RogueAssassin/roguekit"
+    },
+    {
+      "name": "EZONE42/ai-agent-skills-mabc2026",
+      "type": "new",
+      "url": "https://github.com/EZONE42/ai-agent-skills-mabc2026"
+    },
+    {
+      "name": "DejavuMoe/tgseek",
+      "type": "new",
+      "url": "https://github.com/DejavuMoe/tgseek"
+    },
+    {
+      "name": "suhas12345685-pro/ai-engineering-skills",
+      "type": "new",
+      "url": "https://github.com/suhas12345685-pro/ai-engineering-skills"
+    },
+    {
+      "name": "kuangketongxue/english-daily-skill",
+      "type": "new",
+      "url": "https://github.com/kuangketongxue/english-daily-skill"
+    },
+    {
+      "name": "metraflaxtech-png/agent-toolbelt",
+      "type": "new",
+      "url": "https://github.com/metraflaxtech-png/agent-toolbelt"
+    },
+    {
+      "name": "rslivecode/ai-website-maker",
+      "type": "new",
+      "url": "https://github.com/rslivecode/ai-website-maker"
+    },
+    {
+      "name": "pasrom/km",
+      "type": "new",
+      "url": "https://github.com/pasrom/km"
+    },
+    {
+      "name": "jongleberry/code-reviewer",
+      "type": "new",
+      "url": "https://github.com/jongleberry/code-reviewer"
+    },
+    {
+      "name": "maximusmaximus/poa-agent-kit",
+      "type": "new",
+      "url": "https://github.com/maximusmaximus/poa-agent-kit"
+    },
+    {
+      "name": "Li-start363/claude-helm",
+      "type": "new",
+      "url": "https://github.com/Li-start363/claude-helm"
+    },
+    {
+      "name": "ingf/vps-latency-benchmark",
+      "type": "new",
+      "url": "https://github.com/ingf/vps-latency-benchmark"
+    },
+    {
+      "name": "junhewk/herdr-orchmcp",
+      "type": "new",
+      "url": "https://github.com/junhewk/herdr-orchmcp"
+    },
+    {
+      "name": "omixam/animacedario",
+      "type": "new",
+      "url": "https://github.com/omixam/animacedario"
+    },
+    {
+      "name": "deepcoldy/botmux",
+      "type": "new",
+      "url": "https://github.com/deepcoldy/botmux"
+    },
+    {
+      "name": "stablyai/orca",
+      "type": "new",
+      "url": "https://github.com/stablyai/orca"
+    },
+    {
+      "name": "Thibaultbm/claude-seo-geo",
+      "type": "new",
+      "url": "https://github.com/Thibaultbm/claude-seo-geo"
+    },
+    {
+      "name": "flukytech/flukyskill-plugins",
+      "type": "new",
+      "url": "https://github.com/flukytech/flukyskill-plugins"
+    },
+    {
+      "name": "orgsonai/teamstream",
+      "type": "new",
+      "url": "https://github.com/orgsonai/teamstream"
+    },
+    {
+      "name": "Toast1zz/ToastMonitor",
+      "type": "new",
+      "url": "https://github.com/Toast1zz/ToastMonitor"
+    },
+    {
+      "name": "soulsimulation/soulsimulation",
+      "type": "new",
+      "url": "https://github.com/soulsimulation/soulsimulation"
+    },
+    {
+      "name": "hashgraph-online/awesome-ai-plugins",
+      "type": "new",
+      "url": "https://github.com/hashgraph-online/awesome-ai-plugins"
+    },
+    {
+      "name": "zhaoyang51/vpn-tizi-fanqiang",
+      "type": "new",
+      "url": "https://github.com/zhaoyang51/vpn-tizi-fanqiang"
+    },
+    {
+      "name": "dzeveckij/tokometer",
+      "type": "new",
+      "url": "https://github.com/dzeveckij/tokometer"
+    },
+    {
+      "name": "miladmo/enterprise-agent-engineering",
+      "type": "new",
+      "url": "https://github.com/miladmo/enterprise-agent-engineering"
+    },
+    {
+      "name": "OwenLeee/dblens-mcp",
+      "type": "new",
+      "url": "https://github.com/OwenLeee/dblens-mcp"
+    },
+    {
+      "name": "lightxa/makefun-u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3-varian2",
+      "type": "new",
+      "url": "https://github.com/lightxa/makefun-u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3-varian2"
+    },
+    {
+      "name": "magnolooo/otterly-daily-lite",
+      "type": "new",
+      "url": "https://github.com/magnolooo/otterly-daily-lite"
+    },
+    {
+      "name": "Sonu8651/AI-AGENT",
+      "type": "new",
+      "url": "https://github.com/Sonu8651/AI-AGENT"
+    },
+    {
+      "name": "xtab6/makefun-json-cleanup-sprint",
+      "type": "new",
+      "url": "https://github.com/xtab6/makefun-json-cleanup-sprint"
+    },
+    {
+      "name": "TuguiDragos/n8n-nodes-ibm-quantum",
+      "type": "new",
+      "url": "https://github.com/TuguiDragos/n8n-nodes-ibm-quantum"
+    },
+    {
+      "name": "ranaosamaa/HEXQUEST",
+      "type": "new",
+      "url": "https://github.com/ranaosamaa/HEXQUEST"
+    },
+    {
+      "name": "twkdevin/agent-skill-eval-sample",
+      "type": "new",
+      "url": "https://github.com/twkdevin/agent-skill-eval-sample"
+    },
+    {
+      "name": "rinkesh2010rpp/sudarshana",
+      "type": "new",
+      "url": "https://github.com/rinkesh2010rpp/sudarshana"
+    },
+    {
+      "name": "mcpHQ/awesome-mcp-servers",
+      "type": "new",
+      "url": "https://github.com/mcpHQ/awesome-mcp-servers"
+    },
+    {
+      "name": "SeanShaffer88/AgentBench",
+      "type": "new",
+      "url": "https://github.com/SeanShaffer88/AgentBench"
+    },
+    {
+      "name": "visorcraft/MongrelDB-Hermes",
+      "type": "new",
+      "url": "https://github.com/visorcraft/MongrelDB-Hermes"
+    },
+    {
+      "name": "perceptron-papers/database-copy-recovery-and-per-agent-copy-cost-model",
+      "type": "new",
+      "url": "https://github.com/perceptron-papers/database-copy-recovery-and-per-agent-copy-cost-model"
+    },
+    {
+      "name": "svetlovtech/capsa",
+      "type": "new",
+      "url": "https://github.com/svetlovtech/capsa"
+    },
+    {
+      "name": "ASV-Labs/patchline-data",
+      "type": "new",
+      "url": "https://github.com/ASV-Labs/patchline-data"
+    },
+    {
+      "name": "michaelespin15-code/booking-agent",
+      "type": "new",
+      "url": "https://github.com/michaelespin15-code/booking-agent"
+    },
+    {
+      "name": "fluxvita/saveslot",
+      "type": "new",
+      "url": "https://github.com/fluxvita/saveslot"
+    },
+    {
+      "name": "volcengine/OpenViking",
+      "type": "new",
+      "url": "https://github.com/volcengine/OpenViking"
+    },
+    {
+      "name": "fyrr-ai/fyrr",
+      "type": "new",
+      "url": "https://github.com/fyrr-ai/fyrr"
+    },
+    {
+      "name": "nudgebee/nudgebee",
+      "type": "new",
+      "url": "https://github.com/nudgebee/nudgebee"
+    },
+    {
+      "name": "doiito/CogniviumDB",
+      "type": "new",
+      "url": "https://github.com/doiito/CogniviumDB"
+    },
+    {
+      "name": "strukto-ai/mirage",
+      "type": "new",
+      "url": "https://github.com/strukto-ai/mirage"
+    },
+    {
+      "name": "sarthakknigam/SentinelMCP",
+      "type": "new",
+      "url": "https://github.com/sarthakknigam/SentinelMCP"
+    },
+    {
+      "name": "lumpcode/lumpcode",
+      "type": "new",
+      "url": "https://github.com/lumpcode/lumpcode"
+    },
+    {
+      "name": "simonw/datasette-lite",
+      "type": "new",
+      "url": "https://github.com/simonw/datasette-lite"
+    },
+    {
+      "name": "HarukiExplorer/tsubunova",
+      "type": "new",
+      "url": "https://github.com/HarukiExplorer/tsubunova"
+    },
+    {
+      "name": "Himanshu5643/cotton-leaf-check",
+      "type": "new",
+      "url": "https://github.com/Himanshu5643/cotton-leaf-check"
+    },
+    {
+      "name": "MahboobAli1/ScamShield-AI",
+      "type": "new",
+      "url": "https://github.com/MahboobAli1/ScamShield-AI"
+    },
+    {
+      "name": "codehamster69/student-ide",
+      "type": "new",
+      "url": "https://github.com/codehamster69/student-ide"
+    },
+    {
+      "name": "Alishahryar1/free-claude-code",
+      "type": "new",
+      "url": "https://github.com/Alishahryar1/free-claude-code"
+    },
+    {
+      "name": "abdultuasikal/Investigasi-Forensik-Digital-Analisis-Ransomware-Annabelle-ANNABELLE",
+      "type": "new",
+      "url": "https://github.com/abdultuasikal/Investigasi-Forensik-Digital-Analisis-Ransomware-Annabelle-ANNABELLE"
+    },
+    {
+      "name": "km6slf/local-browser-agent",
+      "type": "new",
+      "url": "https://github.com/km6slf/local-browser-agent"
+    },
+    {
+      "name": "Atulkumar5772/Peer-Tunnel",
+      "type": "new",
+      "url": "https://github.com/Atulkumar5772/Peer-Tunnel"
+    },
+    {
+      "name": "ZaneAtega/Three-js-Anime-Shader",
+      "type": "new",
+      "url": "https://github.com/ZaneAtega/Three-js-Anime-Shader"
+    },
+    {
+      "name": "yashas-30/Doom",
+      "type": "new",
+      "url": "https://github.com/yashas-30/Doom"
+    },
+    {
+      "name": "hermes-labs-ai/eval-coverage-check",
+      "type": "new",
+      "url": "https://github.com/hermes-labs-ai/eval-coverage-check"
+    },
+    {
+      "name": "WebKit/WebKit",
+      "type": "new",
+      "url": "https://github.com/WebKit/WebKit"
+    },
+    {
+      "name": "mzaiger/SportsDashboard",
+      "type": "new",
+      "url": "https://github.com/mzaiger/SportsDashboard"
+    },
+    {
+      "name": "Mosamaxn/Food-Restaurant-Systemm",
+      "type": "new",
+      "url": "https://github.com/Mosamaxn/Food-Restaurant-Systemm"
+    },
+    {
+      "name": "ksingh0804/guardrailgate",
+      "type": "new",
+      "url": "https://github.com/ksingh0804/guardrailgate"
+    },
+    {
+      "name": "hashgraph-online/hol-guard",
+      "type": "new",
+      "url": "https://github.com/hashgraph-online/hol-guard"
+    },
+    {
+      "name": "Ethersflow/EthersFlow",
+      "type": "new",
+      "url": "https://github.com/Ethersflow/EthersFlow"
+    },
+    {
+      "name": "kyou0x/decoy",
+      "type": "new",
+      "url": "https://github.com/kyou0x/decoy"
+    },
+    {
+      "name": "tanishq-byte/rag-guard",
+      "type": "new",
+      "url": "https://github.com/tanishq-byte/rag-guard"
+    },
+    {
+      "name": "brave/bravebot",
+      "type": "new",
+      "url": "https://github.com/brave/bravebot"
+    },
+    {
+      "name": "equen0X/CrossLayer-Prompt-Injection-Btech-4th-Year-Project",
+      "type": "new",
+      "url": "https://github.com/equen0X/CrossLayer-Prompt-Injection-Btech-4th-Year-Project"
+    },
+    {
+      "name": "Zoybzo/skilllint",
+      "type": "new",
+      "url": "https://github.com/Zoybzo/skilllint"
+    },
+    {
+      "name": "shmilycore/skillguard",
+      "type": "new",
+      "url": "https://github.com/shmilycore/skillguard"
+    },
+    {
+      "name": "HimanshuKushwahadev27/Research_Agent",
+      "type": "new",
+      "url": "https://github.com/HimanshuKushwahadev27/Research_Agent"
+    },
+    {
+      "name": "Nox-HQ/nox",
+      "type": "new",
+      "url": "https://github.com/Nox-HQ/nox"
+    },
+    {
+      "name": "DustyStudy/ai-agent-security-toolkit",
+      "type": "new",
+      "url": "https://github.com/DustyStudy/ai-agent-security-toolkit"
+    },
+    {
+      "name": "mitiemann/bowstreet-runners",
+      "type": "new",
+      "url": "https://github.com/mitiemann/bowstreet-runners"
+    },
+    {
+      "name": "bgdnkor/agent-skill-guard",
+      "type": "new",
+      "url": "https://github.com/bgdnkor/agent-skill-guard"
+    },
+    {
+      "name": "seagrady22/prism",
+      "type": "new",
+      "url": "https://github.com/seagrady22/prism"
+    },
+    {
+      "name": "colussim/HomeCortex",
+      "type": "new",
+      "url": "https://github.com/colussim/HomeCortex"
+    },
+    {
+      "name": "vernonstinebaker/LLMServerPlus",
+      "type": "new",
+      "url": "https://github.com/vernonstinebaker/LLMServerPlus"
+    },
+    {
+      "name": "han-zel-j/local-chat-rag",
+      "type": "new",
+      "url": "https://github.com/han-zel-j/local-chat-rag"
+    },
+    {
+      "name": "braderdin/ps2-retro-nostalgia",
+      "type": "new",
+      "url": "https://github.com/braderdin/ps2-retro-nostalgia"
+    },
+    {
+      "name": "ChukarAI/Vibe_Router",
+      "type": "new",
+      "url": "https://github.com/ChukarAI/Vibe_Router"
+    },
+    {
+      "name": "separ32/FarsiGameStudio",
+      "type": "new",
+      "url": "https://github.com/separ32/FarsiGameStudio"
+    },
+    {
+      "name": "BotaRazvanAndrei/nano-chat-jetson",
+      "type": "new",
+      "url": "https://github.com/BotaRazvanAndrei/nano-chat-jetson"
+    },
+    {
+      "name": "pr-g/llm-gateway",
+      "type": "new",
+      "url": "https://github.com/pr-g/llm-gateway"
+    },
+    {
+      "name": "ghzcool/mydive",
+      "type": "new",
+      "url": "https://github.com/ghzcool/mydive"
+    },
+    {
+      "name": "hegaolovepython/reminix",
+      "type": "new",
+      "url": "https://github.com/hegaolovepython/reminix"
+    },
+    {
+      "name": "blueandhack/binarystar",
+      "type": "new",
+      "url": "https://github.com/blueandhack/binarystar"
+    },
+    {
+      "name": "siva-insights/lasda",
+      "type": "new",
+      "url": "https://github.com/siva-insights/lasda"
+    },
+    {
+      "name": "hwbehrens/axon",
+      "type": "new",
+      "url": "https://github.com/hwbehrens/axon"
+    },
+    {
+      "name": "@modelcontextprotocol/server",
+      "type": "new",
+      "url": "https://www.npmjs.com/package/@modelcontextprotocol/server"
+    },
+    {
+      "name": "@modelcontextprotocol/sdk",
+      "type": "new",
+      "url": "https://www.npmjs.com/package/@modelcontextprotocol/sdk"
+    },
+    {
+      "name": "@modelcontextprotocol/core",
+      "type": "new",
+      "url": "https://www.npmjs.com/package/@modelcontextprotocol/core"
+    },
+    {
+      "name": "@modelcontextprotocol/client",
+      "type": "new",
+      "url": "https://www.npmjs.com/package/@modelcontextprotocol/client"
+    },
+    {
+      "name": "figma-mcp",
+      "type": "new",
+      "url": "https://www.npmjs.com/package/figma-mcp"
+    },
+    {
+      "name": "@modelcontextprotocol/node",
+      "type": "new",
+      "url": "https://www.npmjs.com/package/@modelcontextprotocol/node"
+    },
+    {
+      "name": "@modelcontextprotocol/ext-apps",
+      "type": "new",
+      "url": "https://www.npmjs.com/package/@modelcontextprotocol/ext-apps"
+    },
+    {
+      "name": "ref-tools-mcp",
+      "type": "new",
+      "url": "https://www.npmjs.com/package/ref-tools-mcp"
+    },
+    {
+      "name": "@modelcontextprotocol/express",
+      "type": "new",
+      "url": "https://www.npmjs.com/package/@modelcontextprotocol/express"
+    },
+    {
+      "name": "@reventlessdev/rescript-mcp-sdk",
+      "type": "new",
+      "url": "https://www.npmjs.com/package/@reventlessdev/rescript-mcp-sdk"
+    },
+    {
+      "name": "@anthropic-ai/claude-agent-sdk-linux-x64",
+      "type": "new",
+      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-agent-sdk-linux-x64"
+    },
+    {
+      "name": "@agentclientprotocol/claude-agent-acp",
+      "type": "new",
+      "url": "https://www.npmjs.com/package/@agentclientprotocol/claude-agent-acp"
+    },
+    {
+      "name": "@anthropic-ai/claude-agent-sdk-linux-x64-musl",
+      "type": "new",
+      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-agent-sdk-linux-x64-musl"
+    },
+    {
+      "name": "@anthropic-ai/claude-agent-sdk-linux-arm64",
+      "type": "new",
+      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-agent-sdk-linux-arm64"
+    },
+    {
+      "name": "@anthropic-ai/claude-agent-sdk-win32-x64",
+      "type": "new",
+      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-agent-sdk-win32-x64"
+    },
+    {
+      "name": "@arizeai/openinference-instrumentation-claude-agent-sdk",
+      "type": "new",
+      "url": "https://www.npmjs.com/package/@arizeai/openinference-instrumentation-claude-agent-sdk"
+    },
+    {
+      "name": "@anthropic-ai/claude-agent-sdk-darwin-arm64",
+      "type": "new",
+      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-agent-sdk-darwin-arm64"
+    },
+    {
+      "name": "@anthropic-ai/claude-agent-sdk-linux-arm64-musl",
+      "type": "new",
+      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-agent-sdk-linux-arm64-musl"
+    },
+    {
+      "name": "@anthropic-ai/claude-agent-sdk-darwin-x64",
+      "type": "new",
+      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-agent-sdk-darwin-x64"
+    },
+    {
+      "name": "@anthropic-ai/claude-agent-sdk-win32-arm64",
+      "type": "new",
+      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-agent-sdk-win32-arm64"
+    },
+    {
+      "name": "ai-vision-scraper",
+      "type": "new",
+      "url": "https://www.npmjs.com/package/ai-vision-scraper"
+    },
+    {
+      "name": "playwright",
+      "type": "new",
+      "url": "https://www.npmjs.com/package/playwright"
+    },
+    {
+      "name": "@playwright/test",
+      "type": "new",
+      "url": "https://www.npmjs.com/package/@playwright/test"
+    },
+    {
+      "name": "rata-mcp",
+      "type": "new",
+      "url": "https://www.npmjs.com/package/rata-mcp"
+    },
+    {
+      "name": "@browserbasehq/stagehand",
+      "type": "new",
+      "url": "https://www.npmjs.com/package/@browserbasehq/stagehand"
+    },
+    {
+      "name": "agent-browser",
+      "type": "new",
+      "url": "https://www.npmjs.com/package/agent-browser"
+    },
+    {
+      "name": "@deepseek-ai/dsh-acp-app",
+      "type": "new",
+      "url": "https://www.npmjs.com/package/@deepseek-ai/dsh-acp-app"
+    },
+    {
+      "name": "@azure/ai-projects",
+      "type": "new",
+      "url": "https://www.npmjs.com/package/@azure/ai-projects"
+    },
+    {
+      "name": "chrome-devtools-mcp",
+      "type": "new",
+      "url": "https://www.npmjs.com/package/chrome-devtools-mcp"
+    },
+    {
+      "name": "n8n",
+      "type": "new",
+      "url": "https://www.npmjs.com/package/n8n"
+    },
+    {
+      "name": "ouskiginii/claude-agent-sdk-llama-3.2-3b",
+      "type": "new",
+      "url": "https://huggingface.co/ouskiginii/claude-agent-sdk-llama-3.2-3b"
+    },
+    {
+      "name": "openbmb/MiniCPM4-MCP",
+      "type": "new",
+      "url": "https://huggingface.co/openbmb/MiniCPM4-MCP"
+    },
+    {
+      "name": "artokun/gemma4-comfyui-mcp",
+      "type": "new",
+      "url": "https://huggingface.co/artokun/gemma4-comfyui-mcp"
+    },
+    {
+      "name": "osmosis-ai/osmosis-mcp-4b",
+      "type": "new",
+      "url": "https://huggingface.co/osmosis-ai/osmosis-mcp-4b"
+    },
+    {
+      "name": "heartandkarma/mcp-tool-auditor-1.5b-GGUF",
+      "type": "new",
+      "url": "https://huggingface.co/heartandkarma/mcp-tool-auditor-1.5b-GGUF"
+    },
+    {
+      "name": "mradermacher/mcp-dispatch-qwen3-1.7b-GGUF",
+      "type": "new",
+      "url": "https://huggingface.co/mradermacher/mcp-dispatch-qwen3-1.7b-GGUF"
+    },
+    {
+      "name": "empulse/KiCAD-MCP-Qwen3.5-4B-GGUF",
+      "type": "new",
+      "url": "https://huggingface.co/empulse/KiCAD-MCP-Qwen3.5-4B-GGUF"
+    },
+    {
+      "name": "mcp-testing-jonli-nvidia/MyAwesomeModel-TestRepo",
+      "type": "new",
+      "url": "https://huggingface.co/mcp-testing-jonli-nvidia/MyAwesomeModel-TestRepo"
+    },
+    {
+      "name": "nolabs/deepfabric-blender-mcp-gguf",
+      "type": "new",
+      "url": "https://huggingface.co/nolabs/deepfabric-blender-mcp-gguf"
+    },
+    {
+      "name": "n0wherefast/DeepSeek-R1-Distill-Qwen-1.5B-Insurance-MCP-RAG",
+      "type": "new",
+      "url": "https://huggingface.co/n0wherefast/DeepSeek-R1-Distill-Qwen-1.5B-Insurance-MCP-RAG"
+    },
+    {
+      "name": "mcpdaniel/Qwen3.5-35B-A3B-Uncensored-HauhauCS-Aggressive",
+      "type": "new",
+      "url": "https://huggingface.co/mcpdaniel/Qwen3.5-35B-A3B-Uncensored-HauhauCS-Aggressive"
+    },
+    {
+      "name": "docs.anthropic.com",
+      "type": "new",
+      "url": "https://docs.anthropic.com/"
+    },
+    {
+      "name": "code.claude.com",
+      "type": "new",
+      "url": "https://code.claude.com/docs/"
+    },
+    {
+      "name": "modelcontextprotocol.io",
+      "type": "new",
+      "url": "https://modelcontextprotocol.io/"
+    },
+    {
+      "name": "huggingface.co",
+      "type": "new",
+      "url": "https://huggingface.co/docs"
+    },
+    {
+      "name": "python.langchain.com",
+      "type": "new",
+      "url": "https://python.langchain.com/docs/"
+    },
+    {
+      "name": "docs.llamaindex.ai",
+      "type": "new",
+      "url": "https://docs.llamaindex.ai/"
+    }
+  ],
+  "generated_at": "2026-12-19T08:04:25.898922+00:00"
 }
