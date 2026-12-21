@@ -46,7 +46,8 @@ class PublicAPI:
                 if not retryable or attempt + 1 == self.attempts:
                     raise APIError(f"GET {url} failed with HTTP {error.code}") from error
                 delay = self._retry_delay(error, attempt)
-            except (urllib.error.URLError, TimeoutError, json.JSONDecodeError) as error:
+            except (OSError, json.JSONDecodeError) as error:
+                # URLError, TimeoutError and http.client.RemoteDisconnected are all OSError.
                 last_error = error
                 if attempt + 1 == self.attempts:
                     break
@@ -74,7 +75,8 @@ class PublicAPI:
                 if error.code not in {408, 425, 429, 500, 502, 503, 504} or attempt + 1 == self.attempts:
                     raise APIError(f"POST {url} failed with HTTP {error.code}") from error
                 delay = self._retry_delay(error, attempt)
-            except (urllib.error.URLError, TimeoutError, json.JSONDecodeError) as error:
+            except (OSError, json.JSONDecodeError) as error:
+                # URLError, TimeoutError and http.client.RemoteDisconnected are all OSError.
                 last_error = error
                 if attempt + 1 == self.attempts:
                     break

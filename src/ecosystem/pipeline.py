@@ -10,7 +10,7 @@ import yaml
 
 from ecosystem.discovery.github import discover
 from ecosystem.evaluation.scoring import score
-from ecosystem.http import PublicAPI
+from ecosystem.http import APIError, PublicAPI
 from ecosystem.ranking.ranking import build_rankings
 from ecosystem.research.registries import research as research_registry
 from ecosystem.security.osv import query_osv
@@ -23,6 +23,7 @@ from ecosystem.storage.store import load_json, merge_resources, save_json, save_
 ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "data"
 MIN_UPDATE_INTERVAL_HOURS = 24
+MAX_SKIPPED_RATIO = 0.5
 
 
 def due(
@@ -41,6 +42,34 @@ def due(
     if previous.tzinfo is None:
         previous = previous.replace(tzinfo=timezone.utc)
     return current - previous >= timedelta(hours=interval_hours)
+
+
+def _research_one(client: PublicAPI, candidate: dict[str, Any]) -> dict[str, Any]:
+    return (
+        research(client, candidate)
+        if candidate.get("discovered_via") == "github-search"
+        else (
+            research_registry(candidate)
+            if candidate.get("discovered_via") in {"pypi", "npm", "huggingface"}
+            else {
+                **candidate,
+                "package_type": "documentation",
+                "latest_version": None,
+                "readme_excerpt": "",
+                "readme_url": candidate["url"],
+                "archived": False,
+                "pushed_at": None,
+                "open_issues": 0,
+                "forks": 0,
+                "stars": 0,
+                "dependabot_alerts": [],
+                "secret_scanning_alerts": [],
+                "osv_vulnerabilities": [],
+                "verified_at": utc_now(),
+                "evidence": [{"kind": "official-documentation", "url": candidate["url"], "observed_at": utc_now()}],
+            }
+        )
+    )
 
 
 def run(force: bool = False, root: Path = ROOT, api: PublicAPI | None = None) -> bool:
@@ -73,32 +102,18 @@ def run(force: bool = False, root: Path = ROOT, api: PublicAPI | None = None) ->
             })
         if not candidates:
             raise RuntimeError("Discovery returned no resources; scan is incomplete.")
-        researched = [
-            research(client, candidate)
-            if candidate.get("discovered_via") == "github-search"
-            else (
-                research_registry(candidate)
-                if candidate.get("discovered_via") in {"pypi", "npm", "huggingface"}
-                else {
-                    **candidate,
-                    "package_type": "documentation",
-                    "latest_version": None,
-                    "readme_excerpt": "",
-                    "readme_url": candidate["url"],
-                    "archived": False,
-                    "pushed_at": None,
-                    "open_issues": 0,
-                    "forks": 0,
-                    "stars": 0,
-                    "dependabot_alerts": [],
-                    "secret_scanning_alerts": [],
-                    "osv_vulnerabilities": [],
-                    "verified_at": utc_now(),
-                    "evidence": [{"kind": "official-documentation", "url": candidate["url"], "observed_at": utc_now()}],
-                }
+        researched = []
+        skipped = []
+        for candidate in candidates:
+            try:
+                researched.append(_research_one(client, candidate))
+            except APIError as error:
+                skipped.append(candidate.get("url", candidate.get("name")))
+                print(f"Skipped {candidate.get('url', candidate.get('name'))}: {error}", file=sys.stderr)
+        if not researched or len(skipped) > len(candidates) * MAX_SKIPPED_RATIO:
+            raise RuntimeError(
+                f"Research failed for {len(skipped)} of {len(candidates)} resources; scan is incomplete."
             )
-            for candidate in candidates
-        ]
         for item in researched:
             if item.get("package_type") == "pypi":
                 item["osv_vulnerabilities"] = query_osv(
