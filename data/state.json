@@ -1,8 +1,7 @@
 {
-  "last_started_at": null,
-  "last_finished_at": null,
-  "last_successful_run_at": null,
-  "last_status": "never_run",
-  "last_error": null
+  "last_error": null,
+  "last_finished_at": "2026-12-25T09:11:14.680322+00:00",
+  "last_started_at": "2026-12-25T09:03:04.891918+00:00",
+  "last_status": "success",
+  "last_successful_run_at": "2026-12-25T09:11:14.680322+00:00"
 }
-

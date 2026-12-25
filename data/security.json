@@ -1,1 +1,2666 @@
-{}
+{
+  "https://code.claude.com/docs/": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://docs.anthropic.com/": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://docs.llamaindex.ai/": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/1ouxilisi/rag-agent-redteam-lab": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Possible hardcoded credential or private-key indicator in public text; manual verification required."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 45,
+    "status": "review_required"
+  },
+  "https://github.com/AbdullahAljelamneh/potatoe": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/AdilTajdar4/glidepilot": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/Alansws/KikuSub": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/AndryXSad/world-prediction-2030-20261225": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/AzizMuminov/open-skydive": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/BjarneVDB-1952100/ferrite": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/CodingGeek984/mitsucode": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/DerronRodrigues21/analyzer": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/Elaistra/agent-skill-router": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/Exori-AI/colony-lab-findings": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/FacundoSu1986/Sky-Claw": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/Flysnow206/recallforge-skill": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/HaoPan036/reader-zero": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/HermeticOrmus/code-review-skills": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/HermeticOrmus/setup-env-skills": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/IsluArt/ask-then-prompt": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Possible hardcoded credential or private-key indicator in public text; manual verification required."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 45,
+    "status": "review_required"
+  },
+  "https://github.com/JinPLu/long-run-skill": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/JinPLu/mainline-skill": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/Mangesh19-parate/Twiggy_genie": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/Marco-Lu2508/fLLM": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/MegaProfGPN/viral-clipper-skills": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/Neruvik/Neruvik-IDE": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/Nox-HQ/nox": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/Ormus-Solutions/ormus-explore": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/PisitsunT/projecthub-factory": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/PrismorSec/prismor": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/PurcarasPaul/model-shutdown-check": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/Rameshwor34/trustworthy-ai-guardrails": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/Sarkar-09/AI-company": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/SrimanNarayana7/AI_Experiments": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/Winddfall/LUMEN": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/YannChemin/MCP_geovision": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/Ye-LuoSheng/AgentTraceViewer": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/advcode118/atlas-computer-use": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/ai-ide-news/ai-ide-news.github.io": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/aicodix/webfm": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/airdropfi/growfast-claude-plugin": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/aisecnomad/Nexus-TatarusGate": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Possible hardcoded credential or private-key indicator in public text; manual verification required."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 45,
+    "status": "review_required"
+  },
+  "https://github.com/akunito/daneel": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/alessiogarifo92/claude-skills": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/apache/doris": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/applecore2002-sketch/workflow-seo-skills-free": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/asterioneternal/mf-santa-wrong-gift": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/boheastill/Intranet-Chat-Stream": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/bytebase/bytebase": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/ccfos/nightingale": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/cjtrowbridge/apparat": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/cybagard/cyba-phantom": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/dboy1981/ob-nano": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/deepseek-code-dev/deepseek-code": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/dongioia/rk3588-npu": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/doorlessai/explainer-video": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/dsen9389-ui/ai-group-chat-agent": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/dydtjr1128/claude-bridge": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/eshitakundu/drawer": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/febry10/tired-shopkeeper-sale-20261225": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/febry10/world-prediction-2030-20261225": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/future-agi/trajectdb": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/geostima/dota2-prediction-studio": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/gptme/gptme": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/harshitak13/Twiggy": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Possible hardcoded credential or private-key indicator in public text; manual verification required."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 45,
+    "status": "review_required"
+  },
+  "https://github.com/hashgraph-online/hol-guard": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/impresspress/impresspress": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/itercharles/ContourLab": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/jahirxtrap/cconnect": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/jp979690/toaster-excuse-dec25pm": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/koti2257/Smart-Research-Agent": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/kuldeepjhorar40/OWN_AI_AGENT": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/l0ng-ai/openidea": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/langbot-app/LangBot": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/llmlovehappy-joy/parallax-rlac": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Prompt-injection language detected in public documentation/metadata."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 45,
+    "status": "review_required"
+  },
+  "https://github.com/maddreer/oxide-browser": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/moaazroushdy/awesome-claude-code-skills-daily": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/necrogarde/makefun-boost-x-20261224": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/nitrate07/coding-agent-tests": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/onKazuki/pumpfun-sprint-dec25-e1": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/palipeli/pubicBRIReq": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/pipelab-org/pipelock": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/plosson/agentio-rust": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/realJerryKing/friday": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/robertbackhaus-a11y/REAPER-AI": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Possible hardcoded credential or private-key indicator in public text; manual verification required."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 45,
+    "status": "review_required"
+  },
+  "https://github.com/roviix/community": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/roykisluk/ShortForm": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/s-kojima1227/board-talk": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/shanushekhawat7773-blip/CareerLens-AI": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/shenba1712/wrapped": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/shubhi404/rock-paper-scissors-game": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/sphoorthys06/evaltrace": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/srijanghosh05/Twiggy-Genie": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/stablyai/orca": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/sunerpy/codegraph-rust": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/supremeinferno/earthlapse": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/svetlovtech/capsa": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/tantm97/ai-frontend-design-workflow": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/thanhhuhu/ESP32-Gemini-AI": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/tisfeng/Easydict": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/vickey-kapoor/Operon": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/wei1212wei/claude-code-guardrails-kit": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/ynishimura/kurama": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://github.com/zhaoxian0728/Direct-Conversational-Transaction-Agent-DCTA-": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://huggingface.co/21world/gemma4-comfyui-mcp": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://huggingface.co/artokun/gemma4-comfyui-mcp": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://huggingface.co/docs": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://huggingface.co/empulse/KiCAD-MCP-Qwen3.5-4B-GGUF": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://huggingface.co/heartandkarma/mcp-tool-auditor-1.5b-GGUF": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://huggingface.co/mcp-testing-jonli-nvidia/MyAwesomeModel-TestRepo": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://huggingface.co/mradermacher/MiniCPM4-MCP-i1-GGUF": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://huggingface.co/mradermacher/mcp-dispatch-qwen3-1.7b-GGUF": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://huggingface.co/n0wherefast/DeepSeek-R1-Distill-Qwen-1.5B-Insurance-MCP-RAG": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://huggingface.co/openbmb/MiniCPM4-MCP": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://huggingface.co/osmosis-ai/osmosis-mcp-4b": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://huggingface.co/ouskiginii/claude-agent-sdk-llama-3.2-3b": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://modelcontextprotocol.io/": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://python.langchain.com/docs/": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://www.npmjs.com/package/@agentclientprotocol/claude-agent-acp": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://www.npmjs.com/package/@anthropic-ai/claude-agent-sdk-darwin-arm64": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://www.npmjs.com/package/@anthropic-ai/claude-agent-sdk-darwin-x64": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://www.npmjs.com/package/@anthropic-ai/claude-agent-sdk-linux-arm64": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://www.npmjs.com/package/@anthropic-ai/claude-agent-sdk-linux-arm64-musl": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://www.npmjs.com/package/@anthropic-ai/claude-agent-sdk-linux-x64": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://www.npmjs.com/package/@anthropic-ai/claude-agent-sdk-linux-x64-musl": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://www.npmjs.com/package/@anthropic-ai/claude-agent-sdk-win32-arm64": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://www.npmjs.com/package/@anthropic-ai/claude-agent-sdk-win32-x64": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://www.npmjs.com/package/@arizeai/openinference-instrumentation-claude-agent-sdk": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://www.npmjs.com/package/@azure/ai-projects": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://www.npmjs.com/package/@browserbasehq/stagehand": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://www.npmjs.com/package/@deepseek-ai/dsh-acp-app": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://www.npmjs.com/package/@modelcontextprotocol/client": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://www.npmjs.com/package/@modelcontextprotocol/core": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://www.npmjs.com/package/@modelcontextprotocol/express": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://www.npmjs.com/package/@modelcontextprotocol/ext-apps": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://www.npmjs.com/package/@modelcontextprotocol/node": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://www.npmjs.com/package/@modelcontextprotocol/sdk": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://www.npmjs.com/package/@modelcontextprotocol/server": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://www.npmjs.com/package/@playwright/test": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://www.npmjs.com/package/@reventlessdev/rescript-mcp-sdk": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://www.npmjs.com/package/agent-browser": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://www.npmjs.com/package/ai-vision-scraper": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://www.npmjs.com/package/chrome-devtools-mcp": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://www.npmjs.com/package/figma-mcp": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://www.npmjs.com/package/n8n": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://www.npmjs.com/package/playwright": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://www.npmjs.com/package/rata-mcp": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  },
+  "https://www.npmjs.com/package/ref-tools-mcp": {
+    "checks": [
+      "readme-command-patterns",
+      "repository-archival",
+      "visible-dependabot-alerts"
+    ],
+    "confidence": "low",
+    "findings": [
+      "Static metadata review only; source code and dependency tree were not audited."
+    ],
+    "limitations": [
+      "No clone, install, or execution was performed.",
+      "Public API visibility does not guarantee complete security-advisory coverage.",
+      "Prompt injection and malicious behavior require human review of source and tool outputs."
+    ],
+    "score": 40,
+    "status": "insufficient_evidence"
+  }
+}

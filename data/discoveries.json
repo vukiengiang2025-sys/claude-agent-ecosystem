@@ -1,4 +1,745 @@
 {
-  "generated_at": null,
-  "changes": []
+  "changes": [
+    {
+      "name": "roykisluk/ShortForm",
+      "type": "new",
+      "url": "https://github.com/roykisluk/ShortForm"
+    },
+    {
+      "name": "Elaistra/agent-skill-router",
+      "type": "new",
+      "url": "https://github.com/Elaistra/agent-skill-router"
+    },
+    {
+      "name": "Flysnow206/recallforge-skill",
+      "type": "new",
+      "url": "https://github.com/Flysnow206/recallforge-skill"
+    },
+    {
+      "name": "HermeticOrmus/code-review-skills",
+      "type": "new",
+      "url": "https://github.com/HermeticOrmus/code-review-skills"
+    },
+    {
+      "name": "HermeticOrmus/setup-env-skills",
+      "type": "new",
+      "url": "https://github.com/HermeticOrmus/setup-env-skills"
+    },
+    {
+      "name": "wei1212wei/claude-code-guardrails-kit",
+      "type": "new",
+      "url": "https://github.com/wei1212wei/claude-code-guardrails-kit"
+    },
+    {
+      "name": "MegaProfGPN/viral-clipper-skills",
+      "type": "new",
+      "url": "https://github.com/MegaProfGPN/viral-clipper-skills"
+    },
+    {
+      "name": "moaazroushdy/awesome-claude-code-skills-daily",
+      "type": "new",
+      "url": "https://github.com/moaazroushdy/awesome-claude-code-skills-daily"
+    },
+    {
+      "name": "AbdullahAljelamneh/potatoe",
+      "type": "new",
+      "url": "https://github.com/AbdullahAljelamneh/potatoe"
+    },
+    {
+      "name": "shenba1712/wrapped",
+      "type": "new",
+      "url": "https://github.com/shenba1712/wrapped"
+    },
+    {
+      "name": "roviix/community",
+      "type": "new",
+      "url": "https://github.com/roviix/community"
+    },
+    {
+      "name": "s-kojima1227/board-talk",
+      "type": "new",
+      "url": "https://github.com/s-kojima1227/board-talk"
+    },
+    {
+      "name": "alessiogarifo92/claude-skills",
+      "type": "new",
+      "url": "https://github.com/alessiogarifo92/claude-skills"
+    },
+    {
+      "name": "IsluArt/ask-then-prompt",
+      "type": "new",
+      "url": "https://github.com/IsluArt/ask-then-prompt"
+    },
+    {
+      "name": "applecore2002-sketch/workflow-seo-skills-free",
+      "type": "new",
+      "url": "https://github.com/applecore2002-sketch/workflow-seo-skills-free"
+    },
+    {
+      "name": "Ormus-Solutions/ormus-explore",
+      "type": "new",
+      "url": "https://github.com/Ormus-Solutions/ormus-explore"
+    },
+    {
+      "name": "ai-ide-news/ai-ide-news.github.io",
+      "type": "new",
+      "url": "https://github.com/ai-ide-news/ai-ide-news.github.io"
+    },
+    {
+      "name": "JinPLu/mainline-skill",
+      "type": "new",
+      "url": "https://github.com/JinPLu/mainline-skill"
+    },
+    {
+      "name": "stablyai/orca",
+      "type": "new",
+      "url": "https://github.com/stablyai/orca"
+    },
+    {
+      "name": "JinPLu/long-run-skill",
+      "type": "new",
+      "url": "https://github.com/JinPLu/long-run-skill"
+    },
+    {
+      "name": "HaoPan036/reader-zero",
+      "type": "new",
+      "url": "https://github.com/HaoPan036/reader-zero"
+    },
+    {
+      "name": "nitrate07/coding-agent-tests",
+      "type": "new",
+      "url": "https://github.com/nitrate07/coding-agent-tests"
+    },
+    {
+      "name": "dydtjr1128/claude-bridge",
+      "type": "new",
+      "url": "https://github.com/dydtjr1128/claude-bridge"
+    },
+    {
+      "name": "akunito/daneel",
+      "type": "new",
+      "url": "https://github.com/akunito/daneel"
+    },
+    {
+      "name": "PisitsunT/projecthub-factory",
+      "type": "new",
+      "url": "https://github.com/PisitsunT/projecthub-factory"
+    },
+    {
+      "name": "tantm97/ai-frontend-design-workflow",
+      "type": "new",
+      "url": "https://github.com/tantm97/ai-frontend-design-workflow"
+    },
+    {
+      "name": "doorlessai/explainer-video",
+      "type": "new",
+      "url": "https://github.com/doorlessai/explainer-video"
+    },
+    {
+      "name": "airdropfi/growfast-claude-plugin",
+      "type": "new",
+      "url": "https://github.com/airdropfi/growfast-claude-plugin"
+    },
+    {
+      "name": "febry10/tired-shopkeeper-sale-20261225",
+      "type": "new",
+      "url": "https://github.com/febry10/tired-shopkeeper-sale-20261225"
+    },
+    {
+      "name": "thanhhuhu/ESP32-Gemini-AI",
+      "type": "new",
+      "url": "https://github.com/thanhhuhu/ESP32-Gemini-AI"
+    },
+    {
+      "name": "AdilTajdar4/glidepilot",
+      "type": "new",
+      "url": "https://github.com/AdilTajdar4/glidepilot"
+    },
+    {
+      "name": "onKazuki/pumpfun-sprint-dec25-e1",
+      "type": "new",
+      "url": "https://github.com/onKazuki/pumpfun-sprint-dec25-e1"
+    },
+    {
+      "name": "necrogarde/makefun-boost-x-20261224",
+      "type": "new",
+      "url": "https://github.com/necrogarde/makefun-boost-x-20261224"
+    },
+    {
+      "name": "jp979690/toaster-excuse-dec25pm",
+      "type": "new",
+      "url": "https://github.com/jp979690/toaster-excuse-dec25pm"
+    },
+    {
+      "name": "realJerryKing/friday",
+      "type": "new",
+      "url": "https://github.com/realJerryKing/friday"
+    },
+    {
+      "name": "Ye-LuoSheng/AgentTraceViewer",
+      "type": "new",
+      "url": "https://github.com/Ye-LuoSheng/AgentTraceViewer"
+    },
+    {
+      "name": "Alansws/KikuSub",
+      "type": "new",
+      "url": "https://github.com/Alansws/KikuSub"
+    },
+    {
+      "name": "plosson/agentio-rust",
+      "type": "new",
+      "url": "https://github.com/plosson/agentio-rust"
+    },
+    {
+      "name": "dsen9389-ui/ai-group-chat-agent",
+      "type": "new",
+      "url": "https://github.com/dsen9389-ui/ai-group-chat-agent"
+    },
+    {
+      "name": "febry10/world-prediction-2030-20261225",
+      "type": "new",
+      "url": "https://github.com/febry10/world-prediction-2030-20261225"
+    },
+    {
+      "name": "langbot-app/LangBot",
+      "type": "new",
+      "url": "https://github.com/langbot-app/LangBot"
+    },
+    {
+      "name": "kuldeepjhorar40/OWN_AI_AGENT",
+      "type": "new",
+      "url": "https://github.com/kuldeepjhorar40/OWN_AI_AGENT"
+    },
+    {
+      "name": "AndryXSad/world-prediction-2030-20261225",
+      "type": "new",
+      "url": "https://github.com/AndryXSad/world-prediction-2030-20261225"
+    },
+    {
+      "name": "dboy1981/ob-nano",
+      "type": "new",
+      "url": "https://github.com/dboy1981/ob-nano"
+    },
+    {
+      "name": "l0ng-ai/openidea",
+      "type": "new",
+      "url": "https://github.com/l0ng-ai/openidea"
+    },
+    {
+      "name": "jahirxtrap/cconnect",
+      "type": "new",
+      "url": "https://github.com/jahirxtrap/cconnect"
+    },
+    {
+      "name": "asterioneternal/mf-santa-wrong-gift",
+      "type": "new",
+      "url": "https://github.com/asterioneternal/mf-santa-wrong-gift"
+    },
+    {
+      "name": "apache/doris",
+      "type": "new",
+      "url": "https://github.com/apache/doris"
+    },
+    {
+      "name": "boheastill/Intranet-Chat-Stream",
+      "type": "new",
+      "url": "https://github.com/boheastill/Intranet-Chat-Stream"
+    },
+    {
+      "name": "ynishimura/kurama",
+      "type": "new",
+      "url": "https://github.com/ynishimura/kurama"
+    },
+    {
+      "name": "bytebase/bytebase",
+      "type": "new",
+      "url": "https://github.com/bytebase/bytebase"
+    },
+    {
+      "name": "ccfos/nightingale",
+      "type": "new",
+      "url": "https://github.com/ccfos/nightingale"
+    },
+    {
+      "name": "future-agi/trajectdb",
+      "type": "new",
+      "url": "https://github.com/future-agi/trajectdb"
+    },
+    {
+      "name": "Neruvik/Neruvik-IDE",
+      "type": "new",
+      "url": "https://github.com/Neruvik/Neruvik-IDE"
+    },
+    {
+      "name": "Sarkar-09/AI-company",
+      "type": "new",
+      "url": "https://github.com/Sarkar-09/AI-company"
+    },
+    {
+      "name": "aisecnomad/Nexus-TatarusGate",
+      "type": "new",
+      "url": "https://github.com/aisecnomad/Nexus-TatarusGate"
+    },
+    {
+      "name": "svetlovtech/capsa",
+      "type": "new",
+      "url": "https://github.com/svetlovtech/capsa"
+    },
+    {
+      "name": "impresspress/impresspress",
+      "type": "new",
+      "url": "https://github.com/impresspress/impresspress"
+    },
+    {
+      "name": "aicodix/webfm",
+      "type": "new",
+      "url": "https://github.com/aicodix/webfm"
+    },
+    {
+      "name": "shubhi404/rock-paper-scissors-game",
+      "type": "new",
+      "url": "https://github.com/shubhi404/rock-paper-scissors-game"
+    },
+    {
+      "name": "deepseek-code-dev/deepseek-code",
+      "type": "new",
+      "url": "https://github.com/deepseek-code-dev/deepseek-code"
+    },
+    {
+      "name": "geostima/dota2-prediction-studio",
+      "type": "new",
+      "url": "https://github.com/geostima/dota2-prediction-studio"
+    },
+    {
+      "name": "supremeinferno/earthlapse",
+      "type": "new",
+      "url": "https://github.com/supremeinferno/earthlapse"
+    },
+    {
+      "name": "BjarneVDB-1952100/ferrite",
+      "type": "new",
+      "url": "https://github.com/BjarneVDB-1952100/ferrite"
+    },
+    {
+      "name": "koti2257/Smart-Research-Agent",
+      "type": "new",
+      "url": "https://github.com/koti2257/Smart-Research-Agent"
+    },
+    {
+      "name": "AzizMuminov/open-skydive",
+      "type": "new",
+      "url": "https://github.com/AzizMuminov/open-skydive"
+    },
+    {
+      "name": "palipeli/pubicBRIReq",
+      "type": "new",
+      "url": "https://github.com/palipeli/pubicBRIReq"
+    },
+    {
+      "name": "itercharles/ContourLab",
+      "type": "new",
+      "url": "https://github.com/itercharles/ContourLab"
+    },
+    {
+      "name": "PurcarasPaul/model-shutdown-check",
+      "type": "new",
+      "url": "https://github.com/PurcarasPaul/model-shutdown-check"
+    },
+    {
+      "name": "vickey-kapoor/Operon",
+      "type": "new",
+      "url": "https://github.com/vickey-kapoor/Operon"
+    },
+    {
+      "name": "gptme/gptme",
+      "type": "new",
+      "url": "https://github.com/gptme/gptme"
+    },
+    {
+      "name": "advcode118/atlas-computer-use",
+      "type": "new",
+      "url": "https://github.com/advcode118/atlas-computer-use"
+    },
+    {
+      "name": "maddreer/oxide-browser",
+      "type": "new",
+      "url": "https://github.com/maddreer/oxide-browser"
+    },
+    {
+      "name": "sphoorthys06/evaltrace",
+      "type": "new",
+      "url": "https://github.com/sphoorthys06/evaltrace"
+    },
+    {
+      "name": "srijanghosh05/Twiggy-Genie",
+      "type": "new",
+      "url": "https://github.com/srijanghosh05/Twiggy-Genie"
+    },
+    {
+      "name": "zhaoxian0728/Direct-Conversational-Transaction-Agent-DCTA-",
+      "type": "new",
+      "url": "https://github.com/zhaoxian0728/Direct-Conversational-Transaction-Agent-DCTA-"
+    },
+    {
+      "name": "cybagard/cyba-phantom",
+      "type": "new",
+      "url": "https://github.com/cybagard/cyba-phantom"
+    },
+    {
+      "name": "Mangesh19-parate/Twiggy_genie",
+      "type": "new",
+      "url": "https://github.com/Mangesh19-parate/Twiggy_genie"
+    },
+    {
+      "name": "1ouxilisi/rag-agent-redteam-lab",
+      "type": "new",
+      "url": "https://github.com/1ouxilisi/rag-agent-redteam-lab"
+    },
+    {
+      "name": "Exori-AI/colony-lab-findings",
+      "type": "new",
+      "url": "https://github.com/Exori-AI/colony-lab-findings"
+    },
+    {
+      "name": "hashgraph-online/hol-guard",
+      "type": "new",
+      "url": "https://github.com/hashgraph-online/hol-guard"
+    },
+    {
+      "name": "eshitakundu/drawer",
+      "type": "new",
+      "url": "https://github.com/eshitakundu/drawer"
+    },
+    {
+      "name": "shanushekhawat7773-blip/CareerLens-AI",
+      "type": "new",
+      "url": "https://github.com/shanushekhawat7773-blip/CareerLens-AI"
+    },
+    {
+      "name": "Rameshwor34/trustworthy-ai-guardrails",
+      "type": "new",
+      "url": "https://github.com/Rameshwor34/trustworthy-ai-guardrails"
+    },
+    {
+      "name": "PrismorSec/prismor",
+      "type": "new",
+      "url": "https://github.com/PrismorSec/prismor"
+    },
+    {
+      "name": "Nox-HQ/nox",
+      "type": "new",
+      "url": "https://github.com/Nox-HQ/nox"
+    },
+    {
+      "name": "harshitak13/Twiggy",
+      "type": "new",
+      "url": "https://github.com/harshitak13/Twiggy"
+    },
+    {
+      "name": "pipelab-org/pipelock",
+      "type": "new",
+      "url": "https://github.com/pipelab-org/pipelock"
+    },
+    {
+      "name": "Winddfall/LUMEN",
+      "type": "new",
+      "url": "https://github.com/Winddfall/LUMEN"
+    },
+    {
+      "name": "dongioia/rk3588-npu",
+      "type": "new",
+      "url": "https://github.com/dongioia/rk3588-npu"
+    },
+    {
+      "name": "SrimanNarayana7/AI_Experiments",
+      "type": "new",
+      "url": "https://github.com/SrimanNarayana7/AI_Experiments"
+    },
+    {
+      "name": "YannChemin/MCP_geovision",
+      "type": "new",
+      "url": "https://github.com/YannChemin/MCP_geovision"
+    },
+    {
+      "name": "llmlovehappy-joy/parallax-rlac",
+      "type": "new",
+      "url": "https://github.com/llmlovehappy-joy/parallax-rlac"
+    },
+    {
+      "name": "tisfeng/Easydict",
+      "type": "new",
+      "url": "https://github.com/tisfeng/Easydict"
+    },
+    {
+      "name": "robertbackhaus-a11y/REAPER-AI",
+      "type": "new",
+      "url": "https://github.com/robertbackhaus-a11y/REAPER-AI"
+    },
+    {
+      "name": "cjtrowbridge/apparat",
+      "type": "new",
+      "url": "https://github.com/cjtrowbridge/apparat"
+    },
+    {
+      "name": "Marco-Lu2508/fLLM",
+      "type": "new",
+      "url": "https://github.com/Marco-Lu2508/fLLM"
+    },
+    {
+      "name": "sunerpy/codegraph-rust",
+      "type": "new",
+      "url": "https://github.com/sunerpy/codegraph-rust"
+    },
+    {
+      "name": "DerronRodrigues21/analyzer",
+      "type": "new",
+      "url": "https://github.com/DerronRodrigues21/analyzer"
+    },
+    {
+      "name": "CodingGeek984/mitsucode",
+      "type": "new",
+      "url": "https://github.com/CodingGeek984/mitsucode"
+    },
+    {
+      "name": "FacundoSu1986/Sky-Claw",
+      "type": "new",
+      "url": "https://github.com/FacundoSu1986/Sky-Claw"
+    },
+    {
+      "name": "@modelcontextprotocol/sdk",
+      "type": "new",
+      "url": "https://www.npmjs.com/package/@modelcontextprotocol/sdk"
+    },
+    {
+      "name": "@modelcontextprotocol/server",
+      "type": "new",
+      "url": "https://www.npmjs.com/package/@modelcontextprotocol/server"
+    },
+    {
+      "name": "@modelcontextprotocol/core",
+      "type": "new",
+      "url": "https://www.npmjs.com/package/@modelcontextprotocol/core"
+    },
+    {
+      "name": "@modelcontextprotocol/client",
+      "type": "new",
+      "url": "https://www.npmjs.com/package/@modelcontextprotocol/client"
+    },
+    {
+      "name": "figma-mcp",
+      "type": "new",
+      "url": "https://www.npmjs.com/package/figma-mcp"
+    },
+    {
+      "name": "@modelcontextprotocol/node",
+      "type": "new",
+      "url": "https://www.npmjs.com/package/@modelcontextprotocol/node"
+    },
+    {
+      "name": "@modelcontextprotocol/ext-apps",
+      "type": "new",
+      "url": "https://www.npmjs.com/package/@modelcontextprotocol/ext-apps"
+    },
+    {
+      "name": "@modelcontextprotocol/express",
+      "type": "new",
+      "url": "https://www.npmjs.com/package/@modelcontextprotocol/express"
+    },
+    {
+      "name": "ref-tools-mcp",
+      "type": "new",
+      "url": "https://www.npmjs.com/package/ref-tools-mcp"
+    },
+    {
+      "name": "@reventlessdev/rescript-mcp-sdk",
+      "type": "new",
+      "url": "https://www.npmjs.com/package/@reventlessdev/rescript-mcp-sdk"
+    },
+    {
+      "name": "@anthropic-ai/claude-agent-sdk-linux-x64",
+      "type": "new",
+      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-agent-sdk-linux-x64"
+    },
+    {
+      "name": "@agentclientprotocol/claude-agent-acp",
+      "type": "new",
+      "url": "https://www.npmjs.com/package/@agentclientprotocol/claude-agent-acp"
+    },
+    {
+      "name": "@anthropic-ai/claude-agent-sdk-linux-x64-musl",
+      "type": "new",
+      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-agent-sdk-linux-x64-musl"
+    },
+    {
+      "name": "@anthropic-ai/claude-agent-sdk-linux-arm64",
+      "type": "new",
+      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-agent-sdk-linux-arm64"
+    },
+    {
+      "name": "@anthropic-ai/claude-agent-sdk-win32-x64",
+      "type": "new",
+      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-agent-sdk-win32-x64"
+    },
+    {
+      "name": "@anthropic-ai/claude-agent-sdk-darwin-arm64",
+      "type": "new",
+      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-agent-sdk-darwin-arm64"
+    },
+    {
+      "name": "@arizeai/openinference-instrumentation-claude-agent-sdk",
+      "type": "new",
+      "url": "https://www.npmjs.com/package/@arizeai/openinference-instrumentation-claude-agent-sdk"
+    },
+    {
+      "name": "@anthropic-ai/claude-agent-sdk-linux-arm64-musl",
+      "type": "new",
+      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-agent-sdk-linux-arm64-musl"
+    },
+    {
+      "name": "@anthropic-ai/claude-agent-sdk-darwin-x64",
+      "type": "new",
+      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-agent-sdk-darwin-x64"
+    },
+    {
+      "name": "@anthropic-ai/claude-agent-sdk-win32-arm64",
+      "type": "new",
+      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-agent-sdk-win32-arm64"
+    },
+    {
+      "name": "ai-vision-scraper",
+      "type": "new",
+      "url": "https://www.npmjs.com/package/ai-vision-scraper"
+    },
+    {
+      "name": "playwright",
+      "type": "new",
+      "url": "https://www.npmjs.com/package/playwright"
+    },
+    {
+      "name": "rata-mcp",
+      "type": "new",
+      "url": "https://www.npmjs.com/package/rata-mcp"
+    },
+    {
+      "name": "@playwright/test",
+      "type": "new",
+      "url": "https://www.npmjs.com/package/@playwright/test"
+    },
+    {
+      "name": "@browserbasehq/stagehand",
+      "type": "new",
+      "url": "https://www.npmjs.com/package/@browserbasehq/stagehand"
+    },
+    {
+      "name": "agent-browser",
+      "type": "new",
+      "url": "https://www.npmjs.com/package/agent-browser"
+    },
+    {
+      "name": "@deepseek-ai/dsh-acp-app",
+      "type": "new",
+      "url": "https://www.npmjs.com/package/@deepseek-ai/dsh-acp-app"
+    },
+    {
+      "name": "chrome-devtools-mcp",
+      "type": "new",
+      "url": "https://www.npmjs.com/package/chrome-devtools-mcp"
+    },
+    {
+      "name": "n8n",
+      "type": "new",
+      "url": "https://www.npmjs.com/package/n8n"
+    },
+    {
+      "name": "@azure/ai-projects",
+      "type": "new",
+      "url": "https://www.npmjs.com/package/@azure/ai-projects"
+    },
+    {
+      "name": "ouskiginii/claude-agent-sdk-llama-3.2-3b",
+      "type": "new",
+      "url": "https://huggingface.co/ouskiginii/claude-agent-sdk-llama-3.2-3b"
+    },
+    {
+      "name": "openbmb/MiniCPM4-MCP",
+      "type": "new",
+      "url": "https://huggingface.co/openbmb/MiniCPM4-MCP"
+    },
+    {
+      "name": "artokun/gemma4-comfyui-mcp",
+      "type": "new",
+      "url": "https://huggingface.co/artokun/gemma4-comfyui-mcp"
+    },
+    {
+      "name": "heartandkarma/mcp-tool-auditor-1.5b-GGUF",
+      "type": "new",
+      "url": "https://huggingface.co/heartandkarma/mcp-tool-auditor-1.5b-GGUF"
+    },
+    {
+      "name": "osmosis-ai/osmosis-mcp-4b",
+      "type": "new",
+      "url": "https://huggingface.co/osmosis-ai/osmosis-mcp-4b"
+    },
+    {
+      "name": "mradermacher/mcp-dispatch-qwen3-1.7b-GGUF",
+      "type": "new",
+      "url": "https://huggingface.co/mradermacher/mcp-dispatch-qwen3-1.7b-GGUF"
+    },
+    {
+      "name": "mcp-testing-jonli-nvidia/MyAwesomeModel-TestRepo",
+      "type": "new",
+      "url": "https://huggingface.co/mcp-testing-jonli-nvidia/MyAwesomeModel-TestRepo"
+    },
+    {
+      "name": "empulse/KiCAD-MCP-Qwen3.5-4B-GGUF",
+      "type": "new",
+      "url": "https://huggingface.co/empulse/KiCAD-MCP-Qwen3.5-4B-GGUF"
+    },
+    {
+      "name": "n0wherefast/DeepSeek-R1-Distill-Qwen-1.5B-Insurance-MCP-RAG",
+      "type": "new",
+      "url": "https://huggingface.co/n0wherefast/DeepSeek-R1-Distill-Qwen-1.5B-Insurance-MCP-RAG"
+    },
+    {
+      "name": "mradermacher/MiniCPM4-MCP-i1-GGUF",
+      "type": "new",
+      "url": "https://huggingface.co/mradermacher/MiniCPM4-MCP-i1-GGUF"
+    },
+    {
+      "name": "21world/gemma4-comfyui-mcp",
+      "type": "new",
+      "url": "https://huggingface.co/21world/gemma4-comfyui-mcp"
+    },
+    {
+      "name": "docs.anthropic.com",
+      "type": "new",
+      "url": "https://docs.anthropic.com/"
+    },
+    {
+      "name": "code.claude.com",
+      "type": "new",
+      "url": "https://code.claude.com/docs/"
+    },
+    {
+      "name": "modelcontextprotocol.io",
+      "type": "new",
+      "url": "https://modelcontextprotocol.io/"
+    },
+    {
+      "name": "huggingface.co",
+      "type": "new",
+      "url": "https://huggingface.co/docs"
+    },
+    {
+      "name": "python.langchain.com",
+      "type": "new",
+      "url": "https://python.langchain.com/docs/"
+    },
+    {
+      "name": "docs.llamaindex.ai",
+      "type": "new",
+      "url": "https://docs.llamaindex.ai/"
+    }
+  ],
+  "generated_at": "2026-12-25T09:11:14.674620+00:00"
 }
