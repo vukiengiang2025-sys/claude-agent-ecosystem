@@ -1,1 +1,1274 @@
-{}
+{
+  "all_categories": {
+    "agent-frameworks": [
+      {
+        "category_id": "agent-frameworks",
+        "name": "buggregator/server",
+        "score": 69,
+        "tier": "Experimental",
+        "url": "https://github.com/buggregator/server"
+      },
+      {
+        "category_id": "agent-frameworks",
+        "name": "rudxlabs/one-touch-key",
+        "score": 67,
+        "tier": "Experimental",
+        "url": "https://github.com/rudxlabs/one-touch-key"
+      },
+      {
+        "category_id": "agent-frameworks",
+        "name": "depthark/stayput",
+        "score": 66,
+        "tier": "Experimental",
+        "url": "https://github.com/depthark/stayput"
+      },
+      {
+        "category_id": "agent-frameworks",
+        "name": "kyzh99610/farsail",
+        "score": 66,
+        "tier": "Experimental",
+        "url": "https://github.com/kyzh99610/farsail"
+      },
+      {
+        "category_id": "agent-frameworks",
+        "name": "naive555/sapanjai",
+        "score": 66,
+        "tier": "Experimental",
+        "url": "https://github.com/naive555/sapanjai"
+      },
+      {
+        "category_id": "agent-frameworks",
+        "name": "Einstellung/health-partner",
+        "score": 64,
+        "tier": "Experimental",
+        "url": "https://github.com/Einstellung/health-partner"
+      },
+      {
+        "category_id": "agent-frameworks",
+        "name": "AtharvaPandey-coder/Github-Repo_reviewer",
+        "score": 64,
+        "tier": "Experimental",
+        "url": "https://github.com/AtharvaPandey-coder/Github-Repo_reviewer"
+      },
+      {
+        "category_id": "agent-frameworks",
+        "name": "sherrybutt17-stack/space-shorts-kit",
+        "score": 64,
+        "tier": "Experimental",
+        "url": "https://github.com/sherrybutt17-stack/space-shorts-kit"
+      },
+      {
+        "category_id": "agent-frameworks",
+        "name": "Bee-ruche/squeezeBee",
+        "score": 62,
+        "tier": "Experimental",
+        "url": "https://github.com/Bee-ruche/squeezeBee"
+      },
+      {
+        "category_id": "agent-frameworks",
+        "name": "RandolphFreestyle/cms-incident-cases",
+        "score": 62,
+        "tier": "Experimental",
+        "url": "https://github.com/RandolphFreestyle/cms-incident-cases"
+      }
+    ],
+    "browser-automation": [
+      {
+        "category_id": "browser-automation",
+        "name": "nordstjernen-web/northstar-web-browser",
+        "score": 65,
+        "tier": "Experimental",
+        "url": "https://github.com/nordstjernen-web/northstar-web-browser"
+      },
+      {
+        "category_id": "browser-automation",
+        "name": "ShUbHkHaNdElWaL493/claude-code-extension",
+        "score": 64,
+        "tier": "Experimental",
+        "url": "https://github.com/ShUbHkHaNdElWaL493/claude-code-extension"
+      },
+      {
+        "category_id": "browser-automation",
+        "name": "mohammadchehab/brewser-releases",
+        "score": 64,
+        "tier": "Experimental",
+        "url": "https://github.com/mohammadchehab/brewser-releases"
+      },
+      {
+        "category_id": "browser-automation",
+        "name": "j10t-dev/roam-browser",
+        "score": 63,
+        "tier": "Experimental",
+        "url": "https://github.com/j10t-dev/roam-browser"
+      },
+      {
+        "category_id": "browser-automation",
+        "name": "WebKit/WebKit",
+        "score": 63,
+        "tier": "Experimental",
+        "url": "https://github.com/WebKit/WebKit"
+      },
+      {
+        "category_id": "browser-automation",
+        "name": "afyzfur/afyzhub",
+        "score": 62,
+        "tier": "Experimental",
+        "url": "https://github.com/afyzfur/afyzhub"
+      },
+      {
+        "category_id": "browser-automation",
+        "name": "GugaGlonti/event-horizon",
+        "score": 58,
+        "tier": "Not Recommended",
+        "url": "https://github.com/GugaGlonti/event-horizon"
+      },
+      {
+        "category_id": "browser-automation",
+        "name": "Laticent/feybon",
+        "score": 58,
+        "tier": "Not Recommended",
+        "url": "https://github.com/Laticent/feybon"
+      },
+      {
+        "category_id": "browser-automation",
+        "name": "dishantpanjiyar/X-Auto-Unlike",
+        "score": 58,
+        "tier": "Not Recommended",
+        "url": "https://github.com/dishantpanjiyar/X-Auto-Unlike"
+      },
+      {
+        "category_id": "browser-automation",
+        "name": "John-UNOwen/Yet-Another-Umalator-Fork",
+        "score": 58,
+        "tier": "Not Recommended",
+        "url": "https://github.com/John-UNOwen/Yet-Another-Umalator-Fork"
+      }
+    ],
+    "claude-code-plugins": [
+      {
+        "category_id": "claude-code-plugins",
+        "name": "stablyai/orca",
+        "score": 69,
+        "tier": "Experimental",
+        "url": "https://github.com/stablyai/orca"
+      },
+      {
+        "category_id": "claude-code-plugins",
+        "name": "dgtlchika/trace-leftover",
+        "score": 67,
+        "tier": "Experimental",
+        "url": "https://github.com/dgtlchika/trace-leftover"
+      },
+      {
+        "category_id": "claude-code-plugins",
+        "name": "yonnock/claude-lsp-servers",
+        "score": 67,
+        "tier": "Experimental",
+        "url": "https://github.com/yonnock/claude-lsp-servers"
+      },
+      {
+        "category_id": "claude-code-plugins",
+        "name": "nhatdanhho9-wq/darkbox-foundry",
+        "score": 66,
+        "tier": "Experimental",
+        "url": "https://github.com/nhatdanhho9-wq/darkbox-foundry"
+      },
+      {
+        "category_id": "claude-code-plugins",
+        "name": "ingf/vps-latency-benchmark",
+        "score": 66,
+        "tier": "Experimental",
+        "url": "https://github.com/ingf/vps-latency-benchmark"
+      },
+      {
+        "category_id": "claude-code-plugins",
+        "name": "HeyAnurAI/agents",
+        "score": 66,
+        "tier": "Experimental",
+        "url": "https://github.com/HeyAnurAI/agents"
+      },
+      {
+        "category_id": "claude-code-plugins",
+        "name": "tranjog/rn2native",
+        "score": 66,
+        "tier": "Experimental",
+        "url": "https://github.com/tranjog/rn2native"
+      },
+      {
+        "category_id": "claude-code-plugins",
+        "name": "r0dgu/table",
+        "score": 66,
+        "tier": "Experimental",
+        "url": "https://github.com/r0dgu/table"
+      },
+      {
+        "category_id": "claude-code-plugins",
+        "name": "nghqqa/context-vault",
+        "score": 66,
+        "tier": "Experimental",
+        "url": "https://github.com/nghqqa/context-vault"
+      },
+      {
+        "category_id": "claude-code-plugins",
+        "name": "ipromise2021/acli-lab",
+        "score": 66,
+        "tier": "Experimental",
+        "url": "https://github.com/ipromise2021/acli-lab"
+      }
+    ],
+    "claude-code-skills": [
+      {
+        "category_id": "claude-code-skills",
+        "name": "JasonColapietro/suede-creator-skills",
+        "score": 68,
+        "tier": "Experimental",
+        "url": "https://github.com/JasonColapietro/suede-creator-skills"
+      },
+      {
+        "category_id": "claude-code-skills",
+        "name": "ROY66694/miniworld-ce",
+        "score": 66,
+        "tier": "Experimental",
+        "url": "https://github.com/ROY66694/miniworld-ce"
+      },
+      {
+        "category_id": "claude-code-skills",
+        "name": "sutchan/Agent-Skills-Hub",
+        "score": 66,
+        "tier": "Experimental",
+        "url": "https://github.com/sutchan/Agent-Skills-Hub"
+      },
+      {
+        "category_id": "claude-code-skills",
+        "name": "Grems247-ZR/skillscore",
+        "score": 66,
+        "tier": "Experimental",
+        "url": "https://github.com/Grems247-ZR/skillscore"
+      },
+      {
+        "category_id": "claude-code-skills",
+        "name": "serhatkucukler/repo-inspect",
+        "score": 66,
+        "tier": "Experimental",
+        "url": "https://github.com/serhatkucukler/repo-inspect"
+      },
+      {
+        "category_id": "claude-code-skills",
+        "name": "Aumshah45/oss-scout",
+        "score": 66,
+        "tier": "Experimental",
+        "url": "https://github.com/Aumshah45/oss-scout"
+      },
+      {
+        "category_id": "claude-code-skills",
+        "name": "GIS-Labs/explainer-video-skill",
+        "score": 66,
+        "tier": "Experimental",
+        "url": "https://github.com/GIS-Labs/explainer-video-skill"
+      },
+      {
+        "category_id": "claude-code-skills",
+        "name": "yanghhu/miragea-voiceover-skills",
+        "score": 66,
+        "tier": "Experimental",
+        "url": "https://github.com/yanghhu/miragea-voiceover-skills"
+      },
+      {
+        "category_id": "claude-code-skills",
+        "name": "nsmcheckit/game-audio-tricks",
+        "score": 66,
+        "tier": "Experimental",
+        "url": "https://github.com/nsmcheckit/game-audio-tricks"
+      },
+      {
+        "category_id": "claude-code-skills",
+        "name": "f-tiger/opc-kit",
+        "score": 66,
+        "tier": "Experimental",
+        "url": "https://github.com/f-tiger/opc-kit"
+      }
+    ],
+    "cli-tools": [
+      {
+        "category_id": "cli-tools",
+        "name": "@modelcontextprotocol/ext-apps",
+        "score": 58,
+        "tier": "Not Recommended",
+        "url": "https://www.npmjs.com/package/@modelcontextprotocol/ext-apps"
+      },
+      {
+        "category_id": "cli-tools",
+        "name": "@arizeai/openinference-instrumentation-claude-agent-sdk",
+        "score": 58,
+        "tier": "Not Recommended",
+        "url": "https://www.npmjs.com/package/@arizeai/openinference-instrumentation-claude-agent-sdk"
+      },
+      {
+        "category_id": "cli-tools",
+        "name": "rata-mcp",
+        "score": 58,
+        "tier": "Not Recommended",
+        "url": "https://www.npmjs.com/package/rata-mcp"
+      },
+      {
+        "category_id": "cli-tools",
+        "name": "chrome-devtools-mcp",
+        "score": 58,
+        "tier": "Not Recommended",
+        "url": "https://www.npmjs.com/package/chrome-devtools-mcp"
+      },
+      {
+        "category_id": "cli-tools",
+        "name": "@modelcontextprotocol/sdk",
+        "score": 54,
+        "tier": "Not Recommended",
+        "url": "https://www.npmjs.com/package/@modelcontextprotocol/sdk"
+      },
+      {
+        "category_id": "cli-tools",
+        "name": "@modelcontextprotocol/server",
+        "score": 54,
+        "tier": "Not Recommended",
+        "url": "https://www.npmjs.com/package/@modelcontextprotocol/server"
+      },
+      {
+        "category_id": "cli-tools",
+        "name": "@modelcontextprotocol/core",
+        "score": 54,
+        "tier": "Not Recommended",
+        "url": "https://www.npmjs.com/package/@modelcontextprotocol/core"
+      },
+      {
+        "category_id": "cli-tools",
+        "name": "@modelcontextprotocol/client",
+        "score": 54,
+        "tier": "Not Recommended",
+        "url": "https://www.npmjs.com/package/@modelcontextprotocol/client"
+      },
+      {
+        "category_id": "cli-tools",
+        "name": "@modelcontextprotocol/node",
+        "score": 54,
+        "tier": "Not Recommended",
+        "url": "https://www.npmjs.com/package/@modelcontextprotocol/node"
+      },
+      {
+        "category_id": "cli-tools",
+        "name": "@modelcontextprotocol/express",
+        "score": 54,
+        "tier": "Not Recommended",
+        "url": "https://www.npmjs.com/package/@modelcontextprotocol/express"
+      }
+    ],
+    "local-ai": [
+      {
+        "category_id": "local-ai",
+        "name": "yunsell/policyprobe",
+        "score": 66,
+        "tier": "Experimental",
+        "url": "https://github.com/yunsell/policyprobe"
+      },
+      {
+        "category_id": "local-ai",
+        "name": "surmeliugur/VeloceRS",
+        "score": 66,
+        "tier": "Experimental",
+        "url": "https://github.com/surmeliugur/VeloceRS"
+      },
+      {
+        "category_id": "local-ai",
+        "name": "tomusdrw/arondir",
+        "score": 66,
+        "tier": "Experimental",
+        "url": "https://github.com/tomusdrw/arondir"
+      },
+      {
+        "category_id": "local-ai",
+        "name": "rainer-sharp/Ai-Swarms.net",
+        "score": 63,
+        "tier": "Experimental",
+        "url": "https://github.com/rainer-sharp/Ai-Swarms.net"
+      },
+      {
+        "category_id": "local-ai",
+        "name": "neuralbotnetworks/pocket-cloud-lab",
+        "score": 62,
+        "tier": "Experimental",
+        "url": "https://github.com/neuralbotnetworks/pocket-cloud-lab"
+      },
+      {
+        "category_id": "local-ai",
+        "name": "momisirewal/momix-port",
+        "score": 62,
+        "tier": "Experimental",
+        "url": "https://github.com/momisirewal/momix-port"
+      },
+      {
+        "category_id": "local-ai",
+        "name": "hasz2k/SiloWhisper",
+        "score": 62,
+        "tier": "Experimental",
+        "url": "https://github.com/hasz2k/SiloWhisper"
+      },
+      {
+        "category_id": "local-ai",
+        "name": "niuzipai-gif/aura-studio",
+        "score": 62,
+        "tier": "Experimental",
+        "url": "https://github.com/niuzipai-gif/aura-studio"
+      },
+      {
+        "category_id": "local-ai",
+        "name": "ArcDent/local-llm-monitor",
+        "score": 62,
+        "tier": "Experimental",
+        "url": "https://github.com/ArcDent/local-llm-monitor"
+      },
+      {
+        "category_id": "local-ai",
+        "name": "swapper2929/ESP32C3-LLM",
+        "score": 60,
+        "tier": "Experimental",
+        "url": "https://github.com/swapper2929/ESP32C3-LLM"
+      }
+    ],
+    "memory-systems": [
+      {
+        "category_id": "memory-systems",
+        "name": "appwrite/appwrite",
+        "score": 69,
+        "tier": "Experimental",
+        "url": "https://github.com/appwrite/appwrite"
+      },
+      {
+        "category_id": "memory-systems",
+        "name": "dosco/deeporg",
+        "score": 69,
+        "tier": "Experimental",
+        "url": "https://github.com/dosco/deeporg"
+      },
+      {
+        "category_id": "memory-systems",
+        "name": "Sibyl-Labs/Sibyl-Memory",
+        "score": 69,
+        "tier": "Experimental",
+        "url": "https://github.com/Sibyl-Labs/Sibyl-Memory"
+      },
+      {
+        "category_id": "memory-systems",
+        "name": "spiceai/spiceai",
+        "score": 69,
+        "tier": "Experimental",
+        "url": "https://github.com/spiceai/spiceai"
+      },
+      {
+        "category_id": "memory-systems",
+        "name": "Zaneris/passenger",
+        "score": 69,
+        "tier": "Experimental",
+        "url": "https://github.com/Zaneris/passenger"
+      },
+      {
+        "category_id": "memory-systems",
+        "name": "gotempsh/temps",
+        "score": 69,
+        "tier": "Experimental",
+        "url": "https://github.com/gotempsh/temps"
+      },
+      {
+        "category_id": "memory-systems",
+        "name": "ys-ll/uniterm",
+        "score": 68,
+        "tier": "Experimental",
+        "url": "https://github.com/ys-ll/uniterm"
+      },
+      {
+        "category_id": "memory-systems",
+        "name": "fyrr-ai/fyrr",
+        "score": 67,
+        "tier": "Experimental",
+        "url": "https://github.com/fyrr-ai/fyrr"
+      },
+      {
+        "category_id": "memory-systems",
+        "name": "fluxvita/saveslot",
+        "score": 67,
+        "tier": "Experimental",
+        "url": "https://github.com/fluxvita/saveslot"
+      },
+      {
+        "category_id": "memory-systems",
+        "name": "seo-saas-b2b/atlas-community",
+        "score": 66,
+        "tier": "Experimental",
+        "url": "https://github.com/seo-saas-b2b/atlas-community"
+      }
+    ],
+    "model-integration": [
+      {
+        "category_id": "model-integration",
+        "name": "docs.anthropic.com",
+        "score": 43,
+        "tier": "Not Recommended",
+        "url": "https://docs.anthropic.com/"
+      },
+      {
+        "category_id": "model-integration",
+        "name": "code.claude.com",
+        "score": 43,
+        "tier": "Not Recommended",
+        "url": "https://code.claude.com/docs/"
+      },
+      {
+        "category_id": "model-integration",
+        "name": "modelcontextprotocol.io",
+        "score": 43,
+        "tier": "Not Recommended",
+        "url": "https://modelcontextprotocol.io/"
+      },
+      {
+        "category_id": "model-integration",
+        "name": "huggingface.co",
+        "score": 43,
+        "tier": "Not Recommended",
+        "url": "https://huggingface.co/docs"
+      },
+      {
+        "category_id": "model-integration",
+        "name": "python.langchain.com",
+        "score": 43,
+        "tier": "Not Recommended",
+        "url": "https://python.langchain.com/docs/"
+      },
+      {
+        "category_id": "model-integration",
+        "name": "docs.llamaindex.ai",
+        "score": 43,
+        "tier": "Not Recommended",
+        "url": "https://docs.llamaindex.ai/"
+      }
+    ],
+    "security-sandboxing": [
+      {
+        "category_id": "security-sandboxing",
+        "name": "hashgraph-online/hol-guard",
+        "score": 69,
+        "tier": "Experimental",
+        "url": "https://github.com/hashgraph-online/hol-guard"
+      },
+      {
+        "category_id": "security-sandboxing",
+        "name": "inoio/agents-sandbox",
+        "score": 68,
+        "tier": "Experimental",
+        "url": "https://github.com/inoio/agents-sandbox"
+      },
+      {
+        "category_id": "security-sandboxing",
+        "name": "HaymondM/Trip-Wire",
+        "score": 66,
+        "tier": "Experimental",
+        "url": "https://github.com/HaymondM/Trip-Wire"
+      },
+      {
+        "category_id": "security-sandboxing",
+        "name": "haawklabs/globalstack",
+        "score": 66,
+        "tier": "Experimental",
+        "url": "https://github.com/haawklabs/globalstack"
+      },
+      {
+        "category_id": "security-sandboxing",
+        "name": "DustyStudy/ai-agent-security-toolkit",
+        "score": 66,
+        "tier": "Experimental",
+        "url": "https://github.com/DustyStudy/ai-agent-security-toolkit"
+      },
+      {
+        "category_id": "security-sandboxing",
+        "name": "maximusmaximus/poa-agent-kit",
+        "score": 66,
+        "tier": "Experimental",
+        "url": "https://github.com/maximusmaximus/poa-agent-kit"
+      },
+      {
+        "category_id": "security-sandboxing",
+        "name": "tandelnirav210/woo-support-agent",
+        "score": 65,
+        "tier": "Experimental",
+        "url": "https://github.com/tandelnirav210/woo-support-agent"
+      },
+      {
+        "category_id": "security-sandboxing",
+        "name": "PriyankaSIRIKONDA/analyst-agent",
+        "score": 64,
+        "tier": "Experimental",
+        "url": "https://github.com/PriyankaSIRIKONDA/analyst-agent"
+      },
+      {
+        "category_id": "security-sandboxing",
+        "name": "Mavchris/Agent_Security_Framework",
+        "score": 64,
+        "tier": "Experimental",
+        "url": "https://github.com/Mavchris/Agent_Security_Framework"
+      },
+      {
+        "category_id": "security-sandboxing",
+        "name": "blossomstack/secret-broker",
+        "score": 64,
+        "tier": "Experimental",
+        "url": "https://github.com/blossomstack/secret-broker"
+      }
+    ]
+  },
+  "best_agent_frameworks": [
+    {
+      "category_id": "agent-frameworks",
+      "name": "buggregator/server",
+      "score": 69,
+      "tier": "Experimental",
+      "url": "https://github.com/buggregator/server"
+    },
+    {
+      "category_id": "agent-frameworks",
+      "name": "rudxlabs/one-touch-key",
+      "score": 67,
+      "tier": "Experimental",
+      "url": "https://github.com/rudxlabs/one-touch-key"
+    },
+    {
+      "category_id": "agent-frameworks",
+      "name": "depthark/stayput",
+      "score": 66,
+      "tier": "Experimental",
+      "url": "https://github.com/depthark/stayput"
+    },
+    {
+      "category_id": "agent-frameworks",
+      "name": "kyzh99610/farsail",
+      "score": 66,
+      "tier": "Experimental",
+      "url": "https://github.com/kyzh99610/farsail"
+    },
+    {
+      "category_id": "agent-frameworks",
+      "name": "naive555/sapanjai",
+      "score": 66,
+      "tier": "Experimental",
+      "url": "https://github.com/naive555/sapanjai"
+    },
+    {
+      "category_id": "agent-frameworks",
+      "name": "Einstellung/health-partner",
+      "score": 64,
+      "tier": "Experimental",
+      "url": "https://github.com/Einstellung/health-partner"
+    },
+    {
+      "category_id": "agent-frameworks",
+      "name": "AtharvaPandey-coder/Github-Repo_reviewer",
+      "score": 64,
+      "tier": "Experimental",
+      "url": "https://github.com/AtharvaPandey-coder/Github-Repo_reviewer"
+    },
+    {
+      "category_id": "agent-frameworks",
+      "name": "sherrybutt17-stack/space-shorts-kit",
+      "score": 64,
+      "tier": "Experimental",
+      "url": "https://github.com/sherrybutt17-stack/space-shorts-kit"
+    },
+    {
+      "category_id": "agent-frameworks",
+      "name": "Bee-ruche/squeezeBee",
+      "score": 62,
+      "tier": "Experimental",
+      "url": "https://github.com/Bee-ruche/squeezeBee"
+    },
+    {
+      "category_id": "agent-frameworks",
+      "name": "RandolphFreestyle/cms-incident-cases",
+      "score": 62,
+      "tier": "Experimental",
+      "url": "https://github.com/RandolphFreestyle/cms-incident-cases"
+    }
+  ],
+  "best_automation_tools": [
+    {
+      "category_id": "browser-automation",
+      "name": "nordstjernen-web/northstar-web-browser",
+      "score": 65,
+      "tier": "Experimental",
+      "url": "https://github.com/nordstjernen-web/northstar-web-browser"
+    },
+    {
+      "category_id": "browser-automation",
+      "name": "ShUbHkHaNdElWaL493/claude-code-extension",
+      "score": 64,
+      "tier": "Experimental",
+      "url": "https://github.com/ShUbHkHaNdElWaL493/claude-code-extension"
+    },
+    {
+      "category_id": "browser-automation",
+      "name": "mohammadchehab/brewser-releases",
+      "score": 64,
+      "tier": "Experimental",
+      "url": "https://github.com/mohammadchehab/brewser-releases"
+    },
+    {
+      "category_id": "browser-automation",
+      "name": "j10t-dev/roam-browser",
+      "score": 63,
+      "tier": "Experimental",
+      "url": "https://github.com/j10t-dev/roam-browser"
+    },
+    {
+      "category_id": "browser-automation",
+      "name": "WebKit/WebKit",
+      "score": 63,
+      "tier": "Experimental",
+      "url": "https://github.com/WebKit/WebKit"
+    },
+    {
+      "category_id": "browser-automation",
+      "name": "afyzfur/afyzhub",
+      "score": 62,
+      "tier": "Experimental",
+      "url": "https://github.com/afyzfur/afyzhub"
+    },
+    {
+      "category_id": "browser-automation",
+      "name": "GugaGlonti/event-horizon",
+      "score": 58,
+      "tier": "Not Recommended",
+      "url": "https://github.com/GugaGlonti/event-horizon"
+    },
+    {
+      "category_id": "browser-automation",
+      "name": "Laticent/feybon",
+      "score": 58,
+      "tier": "Not Recommended",
+      "url": "https://github.com/Laticent/feybon"
+    },
+    {
+      "category_id": "browser-automation",
+      "name": "dishantpanjiyar/X-Auto-Unlike",
+      "score": 58,
+      "tier": "Not Recommended",
+      "url": "https://github.com/dishantpanjiyar/X-Auto-Unlike"
+    },
+    {
+      "category_id": "browser-automation",
+      "name": "John-UNOwen/Yet-Another-Umalator-Fork",
+      "score": 58,
+      "tier": "Not Recommended",
+      "url": "https://github.com/John-UNOwen/Yet-Another-Umalator-Fork"
+    }
+  ],
+  "best_claude_code_plugins": [
+    {
+      "category_id": "claude-code-plugins",
+      "name": "stablyai/orca",
+      "score": 69,
+      "tier": "Experimental",
+      "url": "https://github.com/stablyai/orca"
+    },
+    {
+      "category_id": "claude-code-plugins",
+      "name": "dgtlchika/trace-leftover",
+      "score": 67,
+      "tier": "Experimental",
+      "url": "https://github.com/dgtlchika/trace-leftover"
+    },
+    {
+      "category_id": "claude-code-plugins",
+      "name": "yonnock/claude-lsp-servers",
+      "score": 67,
+      "tier": "Experimental",
+      "url": "https://github.com/yonnock/claude-lsp-servers"
+    },
+    {
+      "category_id": "claude-code-plugins",
+      "name": "nhatdanhho9-wq/darkbox-foundry",
+      "score": 66,
+      "tier": "Experimental",
+      "url": "https://github.com/nhatdanhho9-wq/darkbox-foundry"
+    },
+    {
+      "category_id": "claude-code-plugins",
+      "name": "ingf/vps-latency-benchmark",
+      "score": 66,
+      "tier": "Experimental",
+      "url": "https://github.com/ingf/vps-latency-benchmark"
+    },
+    {
+      "category_id": "claude-code-plugins",
+      "name": "HeyAnurAI/agents",
+      "score": 66,
+      "tier": "Experimental",
+      "url": "https://github.com/HeyAnurAI/agents"
+    },
+    {
+      "category_id": "claude-code-plugins",
+      "name": "tranjog/rn2native",
+      "score": 66,
+      "tier": "Experimental",
+      "url": "https://github.com/tranjog/rn2native"
+    },
+    {
+      "category_id": "claude-code-plugins",
+      "name": "r0dgu/table",
+      "score": 66,
+      "tier": "Experimental",
+      "url": "https://github.com/r0dgu/table"
+    },
+    {
+      "category_id": "claude-code-plugins",
+      "name": "nghqqa/context-vault",
+      "score": 66,
+      "tier": "Experimental",
+      "url": "https://github.com/nghqqa/context-vault"
+    },
+    {
+      "category_id": "claude-code-plugins",
+      "name": "ipromise2021/acli-lab",
+      "score": 66,
+      "tier": "Experimental",
+      "url": "https://github.com/ipromise2021/acli-lab"
+    }
+  ],
+  "best_claude_code_skills": [
+    {
+      "category_id": "claude-code-skills",
+      "name": "JasonColapietro/suede-creator-skills",
+      "score": 68,
+      "tier": "Experimental",
+      "url": "https://github.com/JasonColapietro/suede-creator-skills"
+    },
+    {
+      "category_id": "claude-code-skills",
+      "name": "ROY66694/miniworld-ce",
+      "score": 66,
+      "tier": "Experimental",
+      "url": "https://github.com/ROY66694/miniworld-ce"
+    },
+    {
+      "category_id": "claude-code-skills",
+      "name": "sutchan/Agent-Skills-Hub",
+      "score": 66,
+      "tier": "Experimental",
+      "url": "https://github.com/sutchan/Agent-Skills-Hub"
+    },
+    {
+      "category_id": "claude-code-skills",
+      "name": "Grems247-ZR/skillscore",
+      "score": 66,
+      "tier": "Experimental",
+      "url": "https://github.com/Grems247-ZR/skillscore"
+    },
+    {
+      "category_id": "claude-code-skills",
+      "name": "serhatkucukler/repo-inspect",
+      "score": 66,
+      "tier": "Experimental",
+      "url": "https://github.com/serhatkucukler/repo-inspect"
+    },
+    {
+      "category_id": "claude-code-skills",
+      "name": "Aumshah45/oss-scout",
+      "score": 66,
+      "tier": "Experimental",
+      "url": "https://github.com/Aumshah45/oss-scout"
+    },
+    {
+      "category_id": "claude-code-skills",
+      "name": "GIS-Labs/explainer-video-skill",
+      "score": 66,
+      "tier": "Experimental",
+      "url": "https://github.com/GIS-Labs/explainer-video-skill"
+    },
+    {
+      "category_id": "claude-code-skills",
+      "name": "yanghhu/miragea-voiceover-skills",
+      "score": 66,
+      "tier": "Experimental",
+      "url": "https://github.com/yanghhu/miragea-voiceover-skills"
+    },
+    {
+      "category_id": "claude-code-skills",
+      "name": "nsmcheckit/game-audio-tricks",
+      "score": 66,
+      "tier": "Experimental",
+      "url": "https://github.com/nsmcheckit/game-audio-tricks"
+    },
+    {
+      "category_id": "claude-code-skills",
+      "name": "f-tiger/opc-kit",
+      "score": 66,
+      "tier": "Experimental",
+      "url": "https://github.com/f-tiger/opc-kit"
+    }
+  ],
+  "best_coding_tools": [
+    {
+      "category_id": "cli-tools",
+      "name": "@modelcontextprotocol/ext-apps",
+      "score": 58,
+      "tier": "Not Recommended",
+      "url": "https://www.npmjs.com/package/@modelcontextprotocol/ext-apps"
+    },
+    {
+      "category_id": "cli-tools",
+      "name": "@arizeai/openinference-instrumentation-claude-agent-sdk",
+      "score": 58,
+      "tier": "Not Recommended",
+      "url": "https://www.npmjs.com/package/@arizeai/openinference-instrumentation-claude-agent-sdk"
+    },
+    {
+      "category_id": "cli-tools",
+      "name": "rata-mcp",
+      "score": 58,
+      "tier": "Not Recommended",
+      "url": "https://www.npmjs.com/package/rata-mcp"
+    },
+    {
+      "category_id": "cli-tools",
+      "name": "chrome-devtools-mcp",
+      "score": 58,
+      "tier": "Not Recommended",
+      "url": "https://www.npmjs.com/package/chrome-devtools-mcp"
+    },
+    {
+      "category_id": "cli-tools",
+      "name": "@modelcontextprotocol/sdk",
+      "score": 54,
+      "tier": "Not Recommended",
+      "url": "https://www.npmjs.com/package/@modelcontextprotocol/sdk"
+    },
+    {
+      "category_id": "cli-tools",
+      "name": "@modelcontextprotocol/server",
+      "score": 54,
+      "tier": "Not Recommended",
+      "url": "https://www.npmjs.com/package/@modelcontextprotocol/server"
+    },
+    {
+      "category_id": "cli-tools",
+      "name": "@modelcontextprotocol/core",
+      "score": 54,
+      "tier": "Not Recommended",
+      "url": "https://www.npmjs.com/package/@modelcontextprotocol/core"
+    },
+    {
+      "category_id": "cli-tools",
+      "name": "@modelcontextprotocol/client",
+      "score": 54,
+      "tier": "Not Recommended",
+      "url": "https://www.npmjs.com/package/@modelcontextprotocol/client"
+    },
+    {
+      "category_id": "cli-tools",
+      "name": "@modelcontextprotocol/node",
+      "score": 54,
+      "tier": "Not Recommended",
+      "url": "https://www.npmjs.com/package/@modelcontextprotocol/node"
+    },
+    {
+      "category_id": "cli-tools",
+      "name": "@modelcontextprotocol/express",
+      "score": 54,
+      "tier": "Not Recommended",
+      "url": "https://www.npmjs.com/package/@modelcontextprotocol/express"
+    }
+  ],
+  "best_developer_productivity_tools": [],
+  "best_local_ai_tools": [
+    {
+      "category_id": "local-ai",
+      "name": "yunsell/policyprobe",
+      "score": 66,
+      "tier": "Experimental",
+      "url": "https://github.com/yunsell/policyprobe"
+    },
+    {
+      "category_id": "local-ai",
+      "name": "surmeliugur/VeloceRS",
+      "score": 66,
+      "tier": "Experimental",
+      "url": "https://github.com/surmeliugur/VeloceRS"
+    },
+    {
+      "category_id": "local-ai",
+      "name": "tomusdrw/arondir",
+      "score": 66,
+      "tier": "Experimental",
+      "url": "https://github.com/tomusdrw/arondir"
+    },
+    {
+      "category_id": "local-ai",
+      "name": "rainer-sharp/Ai-Swarms.net",
+      "score": 63,
+      "tier": "Experimental",
+      "url": "https://github.com/rainer-sharp/Ai-Swarms.net"
+    },
+    {
+      "category_id": "local-ai",
+      "name": "neuralbotnetworks/pocket-cloud-lab",
+      "score": 62,
+      "tier": "Experimental",
+      "url": "https://github.com/neuralbotnetworks/pocket-cloud-lab"
+    },
+    {
+      "category_id": "local-ai",
+      "name": "momisirewal/momix-port",
+      "score": 62,
+      "tier": "Experimental",
+      "url": "https://github.com/momisirewal/momix-port"
+    },
+    {
+      "category_id": "local-ai",
+      "name": "hasz2k/SiloWhisper",
+      "score": 62,
+      "tier": "Experimental",
+      "url": "https://github.com/hasz2k/SiloWhisper"
+    },
+    {
+      "category_id": "local-ai",
+      "name": "niuzipai-gif/aura-studio",
+      "score": 62,
+      "tier": "Experimental",
+      "url": "https://github.com/niuzipai-gif/aura-studio"
+    },
+    {
+      "category_id": "local-ai",
+      "name": "ArcDent/local-llm-monitor",
+      "score": 62,
+      "tier": "Experimental",
+      "url": "https://github.com/ArcDent/local-llm-monitor"
+    },
+    {
+      "category_id": "local-ai",
+      "name": "swapper2929/ESP32C3-LLM",
+      "score": 60,
+      "tier": "Experimental",
+      "url": "https://github.com/swapper2929/ESP32C3-LLM"
+    }
+  ],
+  "best_mcp_servers": [],
+  "best_memory_systems": [
+    {
+      "category_id": "memory-systems",
+      "name": "appwrite/appwrite",
+      "score": 69,
+      "tier": "Experimental",
+      "url": "https://github.com/appwrite/appwrite"
+    },
+    {
+      "category_id": "memory-systems",
+      "name": "dosco/deeporg",
+      "score": 69,
+      "tier": "Experimental",
+      "url": "https://github.com/dosco/deeporg"
+    },
+    {
+      "category_id": "memory-systems",
+      "name": "Sibyl-Labs/Sibyl-Memory",
+      "score": 69,
+      "tier": "Experimental",
+      "url": "https://github.com/Sibyl-Labs/Sibyl-Memory"
+    },
+    {
+      "category_id": "memory-systems",
+      "name": "spiceai/spiceai",
+      "score": 69,
+      "tier": "Experimental",
+      "url": "https://github.com/spiceai/spiceai"
+    },
+    {
+      "category_id": "memory-systems",
+      "name": "Zaneris/passenger",
+      "score": 69,
+      "tier": "Experimental",
+      "url": "https://github.com/Zaneris/passenger"
+    },
+    {
+      "category_id": "memory-systems",
+      "name": "gotempsh/temps",
+      "score": 69,
+      "tier": "Experimental",
+      "url": "https://github.com/gotempsh/temps"
+    },
+    {
+      "category_id": "memory-systems",
+      "name": "ys-ll/uniterm",
+      "score": 68,
+      "tier": "Experimental",
+      "url": "https://github.com/ys-ll/uniterm"
+    },
+    {
+      "category_id": "memory-systems",
+      "name": "fyrr-ai/fyrr",
+      "score": 67,
+      "tier": "Experimental",
+      "url": "https://github.com/fyrr-ai/fyrr"
+    },
+    {
+      "category_id": "memory-systems",
+      "name": "fluxvita/saveslot",
+      "score": 67,
+      "tier": "Experimental",
+      "url": "https://github.com/fluxvita/saveslot"
+    },
+    {
+      "category_id": "memory-systems",
+      "name": "seo-saas-b2b/atlas-community",
+      "score": 66,
+      "tier": "Experimental",
+      "url": "https://github.com/seo-saas-b2b/atlas-community"
+    }
+  ],
+  "best_new_discoveries": [
+    {
+      "category_id": "claude-code-plugins",
+      "name": "stablyai/orca",
+      "score": 69,
+      "tier": "Experimental",
+      "url": "https://github.com/stablyai/orca"
+    },
+    {
+      "category_id": "agent-frameworks",
+      "name": "buggregator/server",
+      "score": 69,
+      "tier": "Experimental",
+      "url": "https://github.com/buggregator/server"
+    },
+    {
+      "category_id": "memory-systems",
+      "name": "appwrite/appwrite",
+      "score": 69,
+      "tier": "Experimental",
+      "url": "https://github.com/appwrite/appwrite"
+    },
+    {
+      "category_id": "memory-systems",
+      "name": "dosco/deeporg",
+      "score": 69,
+      "tier": "Experimental",
+      "url": "https://github.com/dosco/deeporg"
+    },
+    {
+      "category_id": "memory-systems",
+      "name": "Sibyl-Labs/Sibyl-Memory",
+      "score": 69,
+      "tier": "Experimental",
+      "url": "https://github.com/Sibyl-Labs/Sibyl-Memory"
+    },
+    {
+      "category_id": "memory-systems",
+      "name": "spiceai/spiceai",
+      "score": 69,
+      "tier": "Experimental",
+      "url": "https://github.com/spiceai/spiceai"
+    },
+    {
+      "category_id": "memory-systems",
+      "name": "Zaneris/passenger",
+      "score": 69,
+      "tier": "Experimental",
+      "url": "https://github.com/Zaneris/passenger"
+    },
+    {
+      "category_id": "memory-systems",
+      "name": "gotempsh/temps",
+      "score": 69,
+      "tier": "Experimental",
+      "url": "https://github.com/gotempsh/temps"
+    },
+    {
+      "category_id": "security-sandboxing",
+      "name": "hashgraph-online/hol-guard",
+      "score": 69,
+      "tier": "Experimental",
+      "url": "https://github.com/hashgraph-online/hol-guard"
+    },
+    {
+      "category_id": "claude-code-skills",
+      "name": "JasonColapietro/suede-creator-skills",
+      "score": 68,
+      "tier": "Experimental",
+      "url": "https://github.com/JasonColapietro/suede-creator-skills"
+    }
+  ],
+  "best_security_tools": [
+    {
+      "category_id": "security-sandboxing",
+      "name": "hashgraph-online/hol-guard",
+      "score": 69,
+      "tier": "Experimental",
+      "url": "https://github.com/hashgraph-online/hol-guard"
+    },
+    {
+      "category_id": "security-sandboxing",
+      "name": "inoio/agents-sandbox",
+      "score": 68,
+      "tier": "Experimental",
+      "url": "https://github.com/inoio/agents-sandbox"
+    },
+    {
+      "category_id": "security-sandboxing",
+      "name": "HaymondM/Trip-Wire",
+      "score": 66,
+      "tier": "Experimental",
+      "url": "https://github.com/HaymondM/Trip-Wire"
+    },
+    {
+      "category_id": "security-sandboxing",
+      "name": "haawklabs/globalstack",
+      "score": 66,
+      "tier": "Experimental",
+      "url": "https://github.com/haawklabs/globalstack"
+    },
+    {
+      "category_id": "security-sandboxing",
+      "name": "DustyStudy/ai-agent-security-toolkit",
+      "score": 66,
+      "tier": "Experimental",
+      "url": "https://github.com/DustyStudy/ai-agent-security-toolkit"
+    },
+    {
+      "category_id": "security-sandboxing",
+      "name": "maximusmaximus/poa-agent-kit",
+      "score": 66,
+      "tier": "Experimental",
+      "url": "https://github.com/maximusmaximus/poa-agent-kit"
+    },
+    {
+      "category_id": "security-sandboxing",
+      "name": "tandelnirav210/woo-support-agent",
+      "score": 65,
+      "tier": "Experimental",
+      "url": "https://github.com/tandelnirav210/woo-support-agent"
+    },
+    {
+      "category_id": "security-sandboxing",
+      "name": "PriyankaSIRIKONDA/analyst-agent",
+      "score": 64,
+      "tier": "Experimental",
+      "url": "https://github.com/PriyankaSIRIKONDA/analyst-agent"
+    },
+    {
+      "category_id": "security-sandboxing",
+      "name": "Mavchris/Agent_Security_Framework",
+      "score": 64,
+      "tier": "Experimental",
+      "url": "https://github.com/Mavchris/Agent_Security_Framework"
+    },
+    {
+      "category_id": "security-sandboxing",
+      "name": "blossomstack/secret-broker",
+      "score": 64,
+      "tier": "Experimental",
+      "url": "https://github.com/blossomstack/secret-broker"
+    }
+  ]
+}
